@@ -1,0 +1,759 @@
+{
+  "nav": {
+    "home": "Home",
+    "leistungen": "Unsere Kompetenzen",
+    "ueberUns": "Über Uns",
+    "werWirSind": "Wer wir sind",
+    "marktplaetze": "Marktplätze",
+    "kontakt": "Kontakt",
+    "dienstleistungen": "Unsere Kompetenzen",
+    "dienstleistungenDesc": "Operative Fähigkeiten",
+    "shopify": "Shopify & E-Commerce",
+    "shopifyDesc": "Store Development",
+    "logistik": "Logistik & Standorte",
+    "logistikDesc": "Europäisches Netzwerk",
+    "alleMarktplaetze": "Alle Marktplätze",
+    "uebersicht": "Übersicht",
+    "amazon": "Amazon",
+    "amazonDesc": "FBA & PAN-EU Lösungen",
+    "markalar": "Marken",
+    "alleMarkalar": "Alle Marken",
+    "markalarDesc": "Unsere Eigenmarken",
+    "nordicSchiller": "Nordic Schiller",
+    "smartfarben": "Smartfarben",
+    "caseStudy": "Case Study",
+    "gratisErstgespraech": "Gratis Erstgespräch",
+    "sprache": "Sprache"
+  },
+  "hero": {
+    "tag": "EUROPEAN COMMERCE EXCELLENCE",
+    "title": "Die richtige Route, Vertrauen und nachhaltiges Wachstum im europäischen Handel",
+    "subtitle": "Mit nachhaltigen, strukturierten und regulatorisch aktuellen Prozessen schaffen wir stabile Handels- und Operationsstrukturen in Europa.",
+    "ctaPrimary": "JETZT STRATEGIEGESPRÄCH VEREINBAREN",
+    "ctaSecondary": "UNSERE EXPERTISE",
+    "feature1": "PAN-EU STRATEGIE",
+    "feature2": "VAT COMPLIANCE",
+    "feature3": "MULTICHANNEL OPS",
+    "compliance": "DSGVO KONFORM"
+  },
+  "stats": {
+    "marktplaetze": "Marktplätze",
+    "aktiveProdukte": "Aktive Produkte",
+    "bestellungen": "Bestellungen",
+    "laender": "Länder"
+  },
+  "about": {
+    "title": "Ein sicherer Hafen für Ihren",
+    "titleHighlight": "globalen Erfolg",
+    "description": "HafenX steht für Stabilität und grenzenloses Potenzial. In einer komplexen E-Commerce-Welt navigieren wir Ihr Unternehmen sicher durch die europäischen Märkte.",
+    "stabilitaet": "Stabilität",
+    "stabilitaetDesc": "Ihr Fundament für nachhaltiges Wachstum in der EU.",
+    "innovation": "Innovation",
+    "innovationDesc": "Moderner Technologieansatz mit KI-Unterstützung."
+  },
+  "services": {
+    "title": "Unsere Kompetenzen",
+    "multiChannel": {
+      "title": "Multi-channel Vertrieb",
+      "description": "Präsenz auf Amazon EU & UK, Otto, Kaufland, eBay und mehr. Wir positionieren Ihre Marke optimal."
+    },
+    "shopify": {
+      "title": "Shopify E-Commerce",
+      "description": "Hochprofitable Shopify-Shops, speziell für Ihre Marke optimiert und verkaufsstark gestaltet."
+    },
+    "b2b": {
+      "title": "B2B Lösungen",
+      "description": "Spezialisierte B2B-Plattformen für Großhandel, inkl. Lagerung und Versandorganisation."
+    },
+    "marketing": {
+      "title": "Digital Marketing",
+      "description": "SEO, Google Ads und Social Media Content für maximale Sichtbarkeit Ihrer Produkte."
+    },
+    "ki": {
+      "title": "KI-Preisoptimierung",
+      "description": "Automatisierte Preisanpassungen basierend auf Marktanalysen für tausende Produkte."
+    },
+    "fulfillment": {
+      "title": "Fulfillment Services",
+      "description": "Lagerung, Verpackung und Retourenmanagement mit über 1 Million Sendungen Kapazität."
+    }
+  },
+  "ueberUnsPage": {
+    "tag": "ÜBER UNS",
+    "title": "Eine verlässliche Struktur für den europäischen Handel aufbauen",
+    "description": "HafenX ist eine in Deutschland ansässige Handels- und Operationsorganisation mit klarem Fokus auf den europäischen Markt. Unser Ziel ist es, die komplexen Strukturen des internationalen Handels und E-Commerce für Marken und Hersteller steuerbar, skalierbar und nachhaltig zu gestalten.",
+    "highlight": "Wir sind nicht nur ein beratender Wegweiser, sondern ein aktiver Geschäftspartner, der von Vertriebskanälen über digitale Infrastrukturen bis hin zu Logistik und täglichen operativen Prozessen im Zentrum der Umsetzung steht.",
+    "perspective": {
+      "title": "Unser Blickwinkel",
+      "quote": "\"Mit HafenX findet jede Marke die richtige Route und wächst mit Vertrauen.\"",
+      "paragraph1": "Der europäische Handel ist eine vielschichtige Struktur, die durch die Digitalisierung beschleunigt, aber gleichzeitig komplexer geworden ist. Von außen betrachtet wirkt dieser Markt verlockend – wer jedoch hineintritt, benötigt hohe Disziplin, die richtige Infrastruktur und kontinuierliche Entscheidungsfähigkeit.",
+      "paragraph2": "HafenX ist aus dieser Realität entstanden. Unser Ziel ist es nicht nur, Marken die Richtung zu weisen; wir möchten sie mit starken Infrastrukturen, klaren Prozessen und verlässlichen Partnerschaften tatsächlich ans Ziel bringen.",
+      "paragraph3": "Für uns bedeutet Vertrauen nicht Rhetorik, sondern operative Verantwortung. Wachstum ist keine planlose Expansion, sondern eine nachhaltige Strategie."
+    },
+    "visionMission": {
+      "sectionTitle": "Vision & Mission",
+      "vision": {
+        "title": "Vision",
+        "statement": "Der vertrauenswürdigste Hafen für internationalen Handel und E-Commerce im digitalen Zeitalter Europas zu werden.",
+        "description": "Wir verfolgen das Ziel, eine Struktur aufzubauen, die Marken und Start-ups einen reibungslosen, schnellen und sicheren Zugang zu grenzüberschreitenden Märkten ermöglicht und mit digitaler Transformation, Automatisierung und integrierten Logistiklösungen aktiv die Zukunft des Handels mitgestaltet."
+      },
+      "mission": {
+        "title": "Mission",
+        "paragraph1": "Die Mission von HafenX ist es, Marken und Herstellern, die in den europäischen Markt eintreten möchten, end-to-end integrierte E-Commerce- und Operationslösungen bereitzustellen – basierend auf unserer eigenen unternehmerischen Handelserfahrung.",
+        "paragraph2": "Wir beschränken uns nicht auf Beratung.",
+        "paragraph3": "Durch die aktive Steuerung von Vertriebskanälen, digitalen Infrastrukturen, ERP-Systemen, Logistikprozessen und täglichen operativen Abläufen reduzieren wir Risiken für unsere Partner und ermöglichen nachhaltiges Wachstum.",
+        "paragraph4": "Für uns bedeutet Zusammenarbeit mehr als Dienstleistung.",
+        "paragraph5": "Ein aktiver Handels- und Operationspartner zu sein, ist unser grundlegender Anspruch."
+      }
+    },
+    "principles": {
+      "sectionTitle": "Unsere Prinzipien",
+      "intro": "Alle Entscheidungen und operativen Prozesse bei HafenX basieren auf den folgenden Grundprinzipien:",
+      "items": [
+        { "title": "Kundenorientierung", "description": "Die Zufriedenheit und die Bedürfnisse unserer Kunden stehen stets im Mittelpunkt. Unser Anspruch ist es, echten Mehrwert zu schaffen und ein exzellentes Erlebnis zu bieten." },
+        { "title": "Ethik & Integrität", "description": "Wir handeln nach höchsten ethischen Standards und machen keine Kompromisse bei Ehrlichkeit und Aufrichtigkeit. Integrität ist die Grundlage all unserer Prozesse." },
+        { "title": "Transparenz", "description": "In unserer Kommunikation und in unseren Abläufen verfolgen wir einen offenen, klaren und verantwortungsvollen Ansatz. Wir bauen Beziehungen auf Vertrauen auf." },
+        { "title": "Wertschätzung des Menschen", "description": "Wir begegnen unseren Mitarbeitenden, Geschäftspartnern und der Gesellschaft mit Respekt und fördern die Entwicklung sowie das Wohlbefinden unserer Teams." },
+        { "title": "Respekt vor Umwelt und Natur", "description": "In all unseren Aktivitäten achten wir auf den Schutz der Umwelt und den verantwortungsvollen, nachhaltigen Umgang mit natürlichen Ressourcen." },
+        { "title": "Innovation & kontinuierliche Weiterentwicklung", "description": "Wir streben stetig nach Verbesserung, fördern Offenheit für Veränderung und investieren gezielt in Innovation und nachhaltiges Wachstum." },
+        { "title": "Teamgeist", "description": "Wir sind überzeugt, dass Zusammenarbeit der Schlüssel zum Erfolg ist. Gemeinsam verfolgen wir Ziele, wachsen zusammen und erzielen Erfolge als Team." },
+        { "title": "Gerechtigkeit & Chancengleichheit", "description": "Wir handeln fair, lehnen jede Form von Diskriminierung ab und verankern Chancengleichheit fest in unserer Unternehmenskultur." },
+        { "title": "Exzellenz", "description": "Wir streben nach höchster Qualität in Produkten und Dienstleistungen und schaffen durch unsere Detailorientierung einen nachhaltigen Wettbewerbsvorteil." },
+        { "title": "Soziale Verantwortung", "description": "Wir sind uns unserer Verantwortung gegenüber Gesellschaft und Branche bewusst und messen Erfolg nicht nur am wirtschaftlichen Ergebnis, sondern auch am geschaffenen Mehrwert." }
+      ]
+    },
+    "founder": {
+      "sectionTitle": "Perspektive des Gründers",
+      "name": "Abdullah Yazıcı",
+      "role": "Gründer & CEO, HafenX UG",
+      "paragraph1": "Der Ausgangspunkt für die Gründung von HafenX waren die realen operativen Herausforderungen, mit denen Marken im europäischen Handel konfrontiert sind. Ich wollte eine Organisation aufbauen, die diese Herausforderungen versteht, Verantwortung übernimmt und im Zentrum der operativen Prozesse steht.",
+      "paragraph2": "Internationaler Handel und E-Commerce wirken von außen attraktiv, erfordern jedoch in der Praxis ein hohes Maß an Disziplin, eine belastbare Infrastruktur und die Fähigkeit, kontinuierlich fundierte Entscheidungen zu treffen. HafenX ist aus genau dieser Realität heraus entstanden.",
+      "paragraph3": "Beim Aufbau dieser Struktur haben wir jeden Schritt direkt im operativen Umfeld getestet. Von ERP-Systemen über Marktplatzoperationen bis hin zu Logistik und Preisgestaltung haben wir sämtliche Prozesse selbst durchlaufen – nicht theoretisch, sondern als aktiver Teil der täglichen Operation.",
+      "paragraph4": "Für mich ist HafenX keine Organisation für kurzfristige Projekte, sondern eine Handelsstruktur, die langfristige Partnerschaften aufbaut, Risiken bewusst steuert und nachhaltiges Wachstum im europäischen Markt ermöglicht.",
+      "paragraph5": "Heute steht HafenX für eine Organisation, die auf echter operativer Erfahrung, klaren Prinzipien und einem Team basiert, das Verantwortung nicht scheut. Positioniert für all jene, die wissen, dass Vertrauen, Stabilität und diszipliniertes Wachstum kein Zufall sind."
+    },
+    "stillerAbschluss": {
+      "title": "Stiller Abschluss",
+      "quote": "HafenX beschreibt Handel nicht aus der Distanz, sondern gestaltet und steuert ihn aus dem Inneren heraus."
+    }
+  },
+  "partners": {
+    "tag": "Unsere Marktplätze",
+    "title": "Weltweite Präsenz, lokale Expertise"
+  },
+  "testimonial": {
+    "quote": "Dank HafenX konnten wir als türkischer Hersteller unsere Produkte erfolgreich in ganz Europa einführen. Die Expertise und Unterstützung waren unvergleichlich.",
+    "author": "M. Kemal Aydemir",
+    "role": "Geschäftsführer"
+  },
+  "cta": {
+    "title": "Bereit für den nächsten Schritt?",
+    "description": "Lassen Sie uns gemeinsam Ihren sicheren Hafen im digitalen Handel aufbauen. Kontaktieren Sie uns für ein unverbindliches Erstgespräch.",
+    "button": "Beratungstermin vereinbaren"
+  },
+  "footer": {
+    "description": "HafenX UG ist Ihr spezialisierter Partner für den paneuropäischen E-Commerce. Wir verbinden Tradition mit modernster Technologie.",
+    "services": "Services",
+    "marktplatzAnalyse": "Marktplatz-Analyse",
+    "shopifyDevelopment": "Shopify Development",
+    "logistikVersand": "Logistik & Versand",
+    "kiStrategie": "KI-Strategie",
+    "kontakt": "Kontakt",
+    "newsletter": "Newsletter",
+    "emailPlaceholder": "E-Mail Adresse",
+    "copyright": "© 2024 HafenX UG. Alle Rechte vorbehalten.",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "agb": "AGB",
+    "cookies": "Cookies"
+  },
+  "legal": {
+    "impressum": "Impressum",
+    "impressumTitle": "Angaben gemäß § 5 TMG",
+    "impressumCompanyHeading": "Unternehmen",
+    "impressumCompany": "HafenX UG (haftungsbeschränkt)\nWankelstr. 5\n71272 Renningen\nDeutschland",
+    "impressumContactHeading": "Kontakt",
+    "impressumContact": "Tel.: +49 7159 4591920\nE-Mail: sales{'@'}hafenx.com",
+    "impressumRegisterHeading": "Registereintrag",
+    "impressumRegister": "Registergericht: Amtsgericht Stuttgart\nRegisternummer: HRB 794340\nUmsatzsteuer-Identifikationsnummer: DE339105445",
+    "impressumResponsibleHeading": "Geschäftsführer",
+    "impressumResponsible": "Abdullah Yazici",
+    "impressumDisputeHeading": "Streitschlichtung",
+    "impressumDispute": "Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle weder verpflichtet noch bereit.",
+    "datenschutzTitle": "Datenschutzerklärung",
+    "datenschutzIntro": "Im Folgenden informieren wir Sie über den Umgang mit Ihren personenbezogenen Daten bei der Nutzung unserer Website.",
+    "ds1Title": "1) Einleitung und Kontaktdaten des Verantwortlichen",
+    "ds1_1": "1.1 Wir freuen uns, dass Sie unsere Website besuchen, und bedanken uns für Ihr Interesse. Im Folgenden informieren wir Sie über den Umgang mit Ihren personenbezogenen Daten bei der Nutzung unserer Website. Personenbezogene Daten sind hierbei alle Daten, mit denen Sie persönlich identifiziert werden können.",
+    "ds1_2": "1.2 Verantwortlicher für die Datenverarbeitung auf dieser Website im Sinne der Datenschutz-Grundverordnung (DSGVO) ist HafenX UG (haftungsbeschränkt), Wankelstr. 5, 71272 Renningen, Deutschland, Tel.: +49 7159 4591920, E-Mail: sales{'@'}hafenx.com. Der für die Verarbeitung von personenbezogenen Daten Verantwortliche ist diejenige natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten entscheidet.",
+    "ds2Title": "2) Datenerfassung beim Besuch unserer Website",
+    "ds2_1": "2.1 Bei der bloß informatorischen Nutzung unserer Website, also wenn Sie sich nicht registrieren oder uns anderweitig Informationen übermitteln, erheben wir nur solche Daten, die Ihr Browser an den Seitenserver übermittelt (sog. \"Server-Logfiles\"). Wenn Sie unsere Website aufrufen, erheben wir die folgenden Daten, die für uns technisch erforderlich sind, um Ihnen die Website anzuzeigen: Unsere besuchte Website; Datum und Uhrzeit zum Zeitpunkt des Zugriffes; Menge der gesendeten Daten in Byte; Quelle/Verweis, von welchem Sie auf die Seite gelangten; Verwendeter Browser; Verwendetes Betriebssystem; Verwendete IP-Adresse (ggf.: in anonymisierter Form). Die Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. f DSGVO auf Basis unseres berechtigten Interesses an der Verbesserung der Stabilität und Funktionalität unserer Website. Eine Weitergabe oder anderweitige Verwendung der Daten findet nicht statt. Wir behalten uns allerdings vor, die Server-Logfiles nachträglich zu überprüfen, sollten konkrete Anhaltspunkte auf eine rechtswidrige Nutzung hinweisen.",
+    "ds2_2": "2.2 Diese Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung personenbezogener Daten und anderer vertraulicher Inhalte (z.B. Bestellungen oder Anfragen an den Verantwortlichen) eine SSL-bzw. TLS-Verschlüsselung. Sie können eine verschlüsselte Verbindung an der Zeichenfolge \"https://\" und dem Schloss-Symbol in Ihrer Browserzeile erkennen.",
+    "ds3Title": "3) Hosting & Content-Delivery-Network",
+    "ds3_1": "3.1 Cloudflare – Für das Hosting unserer Website und die Darstellung der Seiteninhalte nutzen wir das System des folgenden Anbieters: Cloudflare Inc., 101 Townsend St. San Francisco, CA 94107, USA. Sämtliche auf unserer Website erhobenen Daten werden auf den Servern des Anbieters verarbeitet. Wir haben mit dem Anbieter einen Auftragsverarbeitungsvertrag geschlossen, der den Schutz der Daten unserer Seitenbesucher sicherstellt und eine unberechtigte Weitergabe an Dritte untersagt. Für Datenübermittlungen in die USA hat sich der Anbieter dem EU-US-Datenschutzrahmen (EU-US Data Privacy Framework) angeschlossen.",
+    "ds3_2": "3.2 SiteGround – Für das Hosting unserer Website und die Darstellung der Seiteninhalte nutzen wir das System des folgenden Anbieters: SiteGround Spain S.L., Calle de Prim 19, 28004 Madrid, Spanien. Sämtliche auf unserer Website erhobenen Daten werden auf den Servern des Anbieters verarbeitet. Wir haben mit dem Anbieter einen Auftragsverarbeitungsvertrag geschlossen. Daten können zudem übermittelt werden an: SiteGround Hosting Ltd., London, Vereinigtes Königreich. Bei einer Datenübermittlung in das Vereinigte Königreich ist ein angemessenes Datenschutzniveau durch einen Angemessenheitsbeschluss der Europäischen Kommission gewährleistet.",
+    "ds3_3": "3.3 Cloudflare CDN – Wir nutzen ein Content Delivery Network des folgenden Anbieters: Cloudflare Inc., 101 Townsend St. San Francisco, CA 94107, USA. Die Verarbeitung erfolgt zur Wahrung unseres berechtigten Interesses an der Verbesserung der Stabilität und Funktionalität unserer Website gem. Art. 6 Abs. 1 lit. f DSGVO. Für Datenübermittlungen in die USA hat sich der Anbieter dem EU-US-Datenschutzrahmen angeschlossen.",
+    "ds3_4": "3.4 Shopify – Wir nutzen ein Content Delivery Network des folgenden Anbieters: Shopify International Limited, Victoria Buildings, 1-2 Haddington Road, Dublin 4, Irland. Daten können zudem übertragen werden an: Shopify Inc., Kanada; Cloudflare Inc., USA. Die Verarbeitung erfolgt gem. Art. 6 Abs. 1 lit. f DSGVO. Bei einer Datenübermittlung nach Kanada ist ein angemessenes Datenschutzniveau gewährleistet. Für Datenübermittlungen in die USA hat sich der Datenempfänger dem EU-US-Datenschutzrahmen angeschlossen.",
+    "ds3_5": "3.5 SiteGround CDN – Wir nutzen ein Content Delivery Network des folgenden Anbieters: SiteGround Spain S.L., Madrid, Spanien. Die Verarbeitung erfolgt gem. Art. 6 Abs. 1 lit. f DSGVO. Daten können zudem übermittelt werden an: SiteGround Hosting Ltd., London, Vereinigtes Königreich. Bei einer Datenübermittlung in das Vereinigte Königreich ist ein angemessenes Datenschutzniveau gewährleistet.",
+    "ds4Title": "4) Cookies",
+    "ds4Text": "Um den Besuch unserer Website attraktiv zu gestalten und die Nutzung bestimmter Funktionen zu ermöglichen, verwenden wir Cookies, also kleine Textdateien, die auf Ihrem Endgerät abgelegt werden. Teilweise werden diese Cookies nach Schließen des Browsers automatisch wieder gelöscht (sog. \"Session-Cookies\"), teilweise verbleiben diese Cookies länger auf Ihrem Endgerät (sog. \"persistente Cookies\"). Sofern durch einzelne von uns eingesetzte Cookies auch personenbezogene Daten verarbeitet werden, erfolgt die Verarbeitung gemäß Art. 6 Abs. 1 lit. b DSGVO entweder zur Durchführung des Vertrages, gemäß Art. 6 Abs. 1 lit. a DSGVO im Falle einer erteilten Einwilligung oder gemäß Art. 6 Abs. 1 lit. f DSGVO zur Wahrung unserer berechtigten Interessen. Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies informiert werden und einzeln über deren Annahme entscheiden oder die Annahme von Cookies für bestimmte Fälle oder generell ausschließen können. Bitte beachten Sie, dass bei Nichtannahme von Cookies die Funktionalität unserer Website eingeschränkt sein kann.",
+    "ds5Title": "5) Kontaktaufnahme",
+    "ds5_1": "5.1 Google Calendar – Für die Bereitstellung einer Online-Terminbuchungsfunktion nutzen wir die Dienste von Google Ireland Limited, Dublin, Irland. Daten können zudem an Google LLC, USA übertragen werden. Zum Zwecke der Terminvergabe werden gemäß Art. 6 Abs. 1 lit. b DSGVO Vor- und Zuname sowie Mailadresse erhoben und an den Anbieter übermittelt. Nach Abhaltung des Termins werden Ihre Daten vom Anbieter gelöscht. Für Datenübermittlungen in die USA hat sich der Anbieter dem EU-US-Datenschutzrahmen angeschlossen.",
+    "ds5_2": "5.2 WhatsApp-Business – Sie haben die Möglichkeit, mit uns über WhatsApp der WhatsApp Ireland Limited in Kontakt zu treten. Sofern Sie uns anlässlich eines konkreten Geschäfts per WhatsApp kontaktieren, speichern und verwenden wir die von Ihnen bei WhatsApp genutzte Mobilfunknummer sowie – falls bereitgestellt – Ihren Vor- und Nachnamen gemäß Art. 6 Abs. 1 lit. b DSGVO. Nutzen Sie unseren WhatsApp-Kontakt für allgemeine Anfragen, speichern und verwenden wir die Daten gemäß Art. 6 Abs. 1 lit. f DSGVO. Ihre Daten werden stets nur zur Beantwortung Ihres Anliegens verwendet. Bitte beachten Sie die Datenschutzhinweise von WhatsApp: https://www.whatsapp.com/legal/?eea=1#privacy-policy. Für Datenübermittlungen in die USA hat sich der Anbieter dem EU-US-Datenschutzrahmen angeschlossen.",
+    "ds5_3": "5.3 Im Rahmen der Kontaktaufnahme mit uns (z.B. per Kontaktformular oder E-Mail) werden personenbezogene Daten erhoben. Diese Daten werden ausschließlich zum Zweck der Beantwortung Ihres Anliegens gespeichert und verwendet. Rechtsgrundlage ist unser berechtigtes Interesse gemäß Art. 6 Abs. 1 lit. f DSGVO. Zielt Ihre Kontaktierung auf den Abschluss eines Vertrages ab, so ist zusätzliche Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO. Ihre Daten werden nach abschließender Bearbeitung Ihrer Anfrage gelöscht.",
+    "ds6Title": "6) Webanalysedienste",
+    "ds6_1": "6.1 Google (Universal) Analytics – Diese Website benutzt Google (Universal) Analytics der Google Ireland Limited, Dublin (\"Google\"). Standardmäßig werden beim Besuch Cookies gesetzt; zum Umfang gehört auch Ihre IP-Adresse, die von Google gekürzt wird. Die Verarbeitung erfolgt nur bei Ihrer ausdrücklichen Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO. Ohne Ihre Einwilligung unterbleibt der Einsatz während Ihres Seitenbesuchs. Sie können Ihre Einwilligung über das \"Cookie-Consent-Tool\" widerrufen. Weitere Hinweise: https://policies.google.com/privacy",
+    "ds6_2": "6.2 Google Analytics 4 – Diese Website benutzt Google Analytics 4 der Google Ireland Limited. Die Verarbeitung erfolgt nur bei Ihrer ausdrücklichen Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO. Sie können Ihre Einwilligung über das Cookie-Consent-Tool widerrufen. Weitere Hinweise: https://policies.google.com/privacy",
+    "ds6_3": "6.3 Google Tag Manager – Diese Website nutzt den \"Google Tag Manager\" der Google Ireland Limited. Der Google Tag Manager selbst speichert keine Informationen auf Nutzerendgeräten. Bei Seitenaufruf wird Ihre IP-Adresse an Google übertragen. Die Verarbeitung erfolgt nur bei Ihrer ausdrücklichen Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO. Weitere Hinweise: https://policies.google.com/privacy",
+    "ds7Title": "7) Retargeting/ Remarketing und Conversion-Tracking",
+    "ds7Text": "Meta Pixel mit erweitertem Datenabgleich – Wir verwenden im Modus des erweiterten Datenabgleichs den Dienst \"Meta Pixel\" der Meta Platforms Ireland Limited, Dublin (\"Meta\"). Klickt ein Nutzer auf eine von uns auf Facebook oder Instagram geschaltete Werbeanzeige, wird mithilfe von \"Meta Pixel\" die URL unserer verlinkten Seite um einen Parameter erweitert. Wir verwenden \"Meta Pixel\", um unsere Werbeanzeigen effektiver zu gestalten und die Wirksamkeit zu messen. Alle Verarbeitungen erfolgen nur bei Ihrer ausdrücklichen Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO. Sie können Ihre Einwilligung über das Cookie-Consent-Tool widerrufen. Für Datenübermittlungen in die USA hat sich der Anbieter dem EU-US-Datenschutzrahmen angeschlossen.",
+    "ds8Title": "8) Seitenfunktionalitäten",
+    "ds8_1": "8.1 Adobe Fonts (Typekit) – Diese Seite nutzt Web Fonts des Anbieters Adobe Systems Incorporated, USA. Die Verarbeitung erfolgt nur bei Ihrer ausdrücklichen Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO. Für Datenübermittlungen in die USA hat sich der Anbieter dem EU-US-Datenschutzrahmen angeschlossen.",
+    "ds8_2": "8.2 Google Web Fonts – Diese Seite nutzt Web Fonts der Google Ireland Limited. Die Verarbeitung erfolgt nur bei Ihrer ausdrücklichen Einwilligung gem. Art. 6 Abs. 1 lit. a DSGVO. Für Datenübermittlungen in die USA hat sich der Anbieter dem EU-US-Datenschutzrahmen angeschlossen.",
+    "ds9Title": "9) Tools und Sonstiges",
+    "ds9_1": "9.1 Cookie-Consent-Tool – Diese Website nutzt ein \"Cookie-Consent-Tool\" zur Einholung wirksamer Nutzereinwilligungen für einwilligungspflichtige Cookies. Einwilligungspflichtige Cookies werden nur geladen, wenn der Nutzer entsprechende Einwilligungen erteilt. Die Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. f DSGVO und Art. 6 Abs. 1 lit. c DSGVO.",
+    "ds9_2": "9.2 Für die Erledigung der Buchhaltung nutzen wir cloudbasierte Buchhaltungssoftware folgender Anbieter: AccountOne GmbH, Flensburg; DATEV eG, Nürnberg; easybill GmbH, Kaarst; Haufe-Lexware GmbH & Co. KG (Lexware Office), Freiburg. Der Anbieter verarbeitet Rechnungen und ggf. Bankbewegungen. Sofern personenbezogene Daten verarbeitet werden, erfolgt die Verarbeitung gemäß Art. 6 Abs. 1 lit. f DSGVO.",
+    "ds10Title": "10) Rechte des Betroffenen",
+    "ds10_1": "10.1 Das geltende Datenschutzrecht gewährt Ihnen gegenüber dem Verantwortlichen die nachstehenden Betroffenenrechte: Auskunftsrecht gemäß Art. 15 DSGVO; Recht auf Berichtigung gemäß Art. 16 DSGVO; Recht auf Löschung gemäß Art. 17 DSGVO; Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO; Recht auf Unterrichtung gemäß Art. 19 DSGVO; Recht auf Datenübertragbarkeit gemäß Art. 20 DSGVO; Recht auf Widerruf erteilter Einwilligungen gemäß Art. 7 Abs. 3 DSGVO; Recht auf Beschwerde gemäß Art. 77 DSGVO.",
+    "ds10_2": "10.2 WIDERSPRUCHSRECHT – Wenn wir Ihre personenbezogenen Daten auf Grundlage unseres überwiegenden berechtigten Interesses verarbeiten, haben Sie das Recht, aus Gründen Ihrer besonderen Situation jederzeit Widerspruch einzulegen. Machen Sie von Ihrem Widerspruchsrecht Gebrauch, beenden wir die Verarbeitung. Eine Weiterverarbeitung bleibt vorbehalten, wenn wir zwingende schutzwürdige Gründe nachweisen können. Werden Ihre Daten von uns zur Direktwerbung verarbeitet, haben Sie das Recht, jederzeit Widerspruch gegen die Verarbeitung zu Direktwerbezwecken einzulegen.",
+    "ds11Title": "11) Dauer der Speicherung personenbezogener Daten",
+    "ds11Text": "Die Dauer der Speicherung bemisst sich anhand der jeweiligen Rechtsgrundlage, am Verarbeitungszweck und – sofern einschlägig – an den gesetzlichen Aufbewahrungsfristen. Bei Verarbeitung auf Grundlage einer Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO werden die Daten bis zum Widerruf gespeichert. Bei Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO werden die Daten so lange gespeichert, bis Sie Ihr Widerspruchsrecht nach Art. 21 Abs. 1 DSGVO ausüben. Bei Direktwerbung bis zum Widerspruch nach Art. 21 Abs. 2 DSGVO. Im Übrigen werden personenbezogene Daten gelöscht, wenn sie für die Zwecke nicht mehr notwendig sind.",
+    "agbTitle": "Allgemeine Geschäftsbedingungen mit Kundeninformationen",
+    "agbToc": "Inhaltsverzeichnis",
+    "agb1Title": "1) Geltungsbereich",
+    "agb1_1": "1.1 Diese Allgemeinen Geschäftsbedingungen (nachfolgend \"AGB\") der HafenX UG (haftungsbeschränkt) (nachfolgend \"Verkäufer\"), gelten für alle Verträge zur Lieferung von Waren, die ein Verbraucher oder Unternehmer (nachfolgend \"Kunde\") mit dem Verkäufer hinsichtlich der vom Verkäufer in seinem Online-Shop dargestellten Waren abschließt. Hiermit wird der Einbeziehung von eigenen Bedingungen des Kunden widersprochen, es sei denn, es ist etwas anderes vereinbart.",
+    "agb1_2": "1.2 Verbraucher im Sinne dieser AGB ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können.",
+    "agb1_3": "1.3 Unternehmer im Sinne dieser AGB ist eine natürliche oder juristische Person oder eine rechtsfähige Personengesellschaft, die bei Abschluss eines Rechtsgeschäfts in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt.",
+    "agb2Title": "2) Vertragsschluss",
+    "agb2_1": "2.1 Die im Online-Shop des Verkäufers enthaltenen Produktbeschreibungen stellen keine verbindlichen Angebote seitens des Verkäufers dar, sondern dienen zur Abgabe eines verbindlichen Angebots durch den Kunden.",
+    "agb2_2": "2.2 Der Kunde kann das Angebot über das in den Online-Shop des Verkäufers integrierte Online-Bestellformular abgeben. Dabei gibt der Kunde, nachdem er die ausgewählten Waren in den virtuellen Warenkorb gelegt und den elektronischen Bestellprozess durchlaufen hat, durch Klicken des den Bestellvorgang abschließenden Buttons ein rechtlich verbindliches Vertragsangebot in Bezug auf die im Warenkorb enthaltenen Waren ab.",
+    "agb2_3": "2.3 Der Verkäufer kann das Angebot des Kunden innerhalb von fünf Tagen annehmen, indem er dem Kunden eine schriftliche Auftragsbestätigung oder eine Auftragsbestätigung in Textform (Fax oder E-Mail) übermittelt, wobei insoweit der Zugang der Auftragsbestätigung beim Kunden maßgeblich ist, oder indem er dem Kunden die bestellte Ware liefert, wobei insoweit der Zugang der Ware beim Kunden maßgeblich ist, oder indem er den Kunden nach Abgabe von dessen Bestellung zur Zahlung auffordert. Liegen mehrere der vorgenannten Alternativen vor, kommt der Vertrag in dem Zeitpunkt zustande, in dem eine der vorgenannten Alternativen zuerst eintritt. Die Frist zur Annahme des Angebots beginnt am Tag nach der Absendung des Angebots durch den Kunden zu laufen und endet mit dem Ablauf des fünften Tages, welcher auf die Absendung des Angebots folgt. Nimmt der Verkäufer das Angebot des Kunden innerhalb vorgenannter Frist nicht an, so gilt dies als Ablehnung des Angebots mit der Folge, dass der Kunde nicht mehr an seine Willenserklärung gebunden ist.",
+    "agb2_4": "2.4 Bei Auswahl einer von PayPal angebotenen Zahlungsart erfolgt die Zahlungsabwicklung über den Zahlungsdienstleister PayPal (Europe) S.à r.l. et Cie, S.C.A., 22-24 Boulevard Royal, L-2449 Luxemburg.",
+    "agb2_5": "2.5 Bei der Abgabe eines Angebots über das Online-Bestellformular des Verkäufers wird der Vertragstext nach dem Vertragsschluss vom Verkäufer gespeichert und dem Kunden nach Absendung von dessen Bestellung in Textform (z. B. E-Mail, Fax oder Brief) übermittelt. Eine darüber hinausgehende Zugänglichmachung des Vertragstextes durch den Verkäufer erfolgt nicht.",
+    "agb3Title": "3) Widerrufsrecht",
+    "agb3_1": "3.1 Verbrauchern steht grundsätzlich ein Widerrufsrecht zu.",
+    "agb3_2": "3.2 Nähere Informationen zum Widerrufsrecht ergeben sich aus der Widerrufsbelehrung des Verkäufers.",
+    "agb4Title": "4) Preise und Zahlungsbedingungen",
+    "agb4_1": "4.1 Sofern sich aus der Produktbeschreibung des Verkäufers nichts anderes ergibt, handelt es sich bei den angegebenen Preisen um Gesamtpreise, die die gesetzliche Umsatzsteuer enthalten.",
+    "agb4_2": "4.2 Die Zahlungsmöglichkeit/en wird/werden dem Kunden im Online-Shop des Verkäufers mitgeteilt.",
+    "agb4_3": "4.3 Ist Vorauskasse per Banküberweisung vereinbart, ist die Zahlung sofort nach Vertragsabschluss fällig, sofern die Parteien keinen späteren Fälligkeitstermin vereinbart haben.",
+    "agb5Title": "5) Liefer- und Versandbedingungen",
+    "agb5_1": "5.1 Bietet der Verkäufer den Versand der Ware an, so erfolgt die Lieferung innerhalb des vom Verkäufer angegebenen Liefergebietes an die vom Kunden angegebene Lieferanschrift, sofern nichts anderes vereinbart ist.",
+    "agb5_2": "5.2 Scheitert die Zustellung der Ware aus Gründen, die der Kunde zu vertreten hat, trägt der Kunde die dem Verkäufer hierdurch entstehenden angemessenen Kosten.",
+    "agb6Title": "6) Eigentumsvorbehalt",
+    "agb6Text": "Tritt der Verkäufer in Vorleistung, behält er sich bis zur vollständigen Bezahlung des geschuldeten Kaufpreises das Eigentum an der gelieferten Ware vor.",
+    "agb7Title": "7) Mängelhaftung (Gewährleistung)",
+    "agb7_1": "7.1 Soweit sich aus den nachfolgenden Regelungen nichts anderes ergibt, gelten die Vorschriften der gesetzlichen Mängelhaftung.",
+    "agb7_2": "7.2 Handelt der Kunde als Unternehmer, gelten die gesetzlichen Bestimmungen mit folgenden Modifikationen: Der Verkäufer hat die Wahl der Art der Nacherfüllung. Bei neuen Waren beträgt die Verjährungsfrist für Mängel ein Jahr ab Ablieferung der Ware. Bei gebrauchten Waren sind die Rechte und Ansprüche wegen Mängeln ausgeschlossen. Die Verjährung beginnt nicht erneut, wenn im Rahmen der Mängelhaftung eine Ersatzlieferung erfolgt.",
+    "agb7_3": "7.3 Die vorstehenden Haftungsbeschränkungen und Fristverkürzungen gelten nicht für Schadensersatz- und Aufwendungsersatzansprüche des Kunden sowie für den Fall, dass der Verkäufer den Mangel arglistig verschwiegen hat. Sie gelten auch nicht für Waren, die entsprechend ihrer üblichen Verwendungsweise für ein Bauwerk verwendet wurden und dessen Mangelhaftigkeit verursacht haben. Die Haftungsbeschränkungen und Fristverkürzungen gelten ebenfalls nicht für eine ggf. bestehende Verpflichtung des Verkäufers zur Bereitstellung von Aktualisierungen für digitale Produkte.",
+    "agb8Title": "8) Anwendbares Recht",
+    "agb8Text": "Für sämtliche Rechtsbeziehungen der Parteien gilt das Recht der Bundesrepublik Deutschland unter Ausschluss der Gesetze über den internationalen Kauf beweglicher Waren.",
+    "agb9Title": "9) Gerichtsstand",
+    "agb9Text": "Handelt der Kunde als Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen mit Sitz im Hoheitsgebiet der Bundesrepublik Deutschland, ist ausschließlicher Gerichtsstand für alle Streitigkeiten aus diesem Vertrag der Geschäftssitz des Verkäufers.",
+    "agb10Title": "10) Alternative Streitbeilegung",
+    "agb10_1": "10.1 Die EU-Kommission stellt eine Plattform zur Online-Streitbeilegung bereit, die unter folgendem Link erreichbar ist: https://ec.europa.eu/consumers/odr",
+    "agb10_2": "10.2 Der Verkäufer nimmt an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle nicht teil."
+  },
+  "kontaktPage": {
+    "tag": "Kontakt",
+    "title": "Lassen Sie uns gemeinsam",
+    "titleHighlight": "Anker lichten",
+    "description": "Ihr Partner für E-Commerce Exzellenz und digitale Strategie. Wir begleiten Sie von der ersten Idee bis zum weltweiten Erfolg.",
+    "centralHeading": "Unsere Zentrale",
+    "addressLabel": "Anschrift",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-Mail",
+    "formTitle": "Anfrageformular",
+    "formIntro": "Füllen Sie das Formular aus und einer unserer Strategen wird sich innerhalb von 24h bei Ihnen melden.",
+    "nameLabel": "Vollständiger Name",
+    "namePlaceholder": "Max Mustermann",
+    "companyLabel": "Unternehmen",
+    "companyPlaceholder": "Firma GmbH",
+    "emailFieldLabel": "E-Mail Adresse",
+    "emailPlaceholder": "max{'@'}beispiel.de",
+    "phoneFieldLabel": "Telefonnummer",
+    "phonePlaceholder": "+49 123 456789",
+    "interestLabel": "Interessengebiet",
+    "interestPlaceholder": "Bitte wählen...",
+    "interest1": "Shopify Development & Design",
+    "interest2": "Fulfillment Lösungen",
+    "interest3": "Amazon & Marketplaces",
+    "interest4": "E-Commerce Strategie",
+    "messageLabel": "Ihre Nachricht",
+    "messagePlaceholder": "Wie können wir Ihnen helfen?",
+    "submitButton": "Anfrage senden",
+    "trustTitle": "Zertifizierter Partner von"
+  },
+  "brands": {
+    "tag": "PRAXISERFAHRUNG, DIE ÜBERZEUGT",
+    "title": "Erfolgreich in Eigenregie: Unsere Marken",
+    "description": "Wir beraten nicht nur – wir machen es vor. Als Betreiber eigener erfolgreicher Brands kennen wir jede Facette des E-Commerce Geschäfts aus erster Hand.",
+    "visitWebsite": "Zur Website",
+    "nordicSchiller": {
+      "description": "Nordic Schiller ist eine Lifestyle-Marke, die von der skandinavischen Designphilosophie inspiriert ist und mit minimalistischen, zeitlosen Produkten Wohnräume aufwertet. Das Sortiment reicht von Glaswaren und Textilien über dekorative Elemente bis hin zu funktionalen Haushaltsprodukten.Die Markenidentität von Nordic Schiller basiert auf den Werten Schlichtheit, Qualität und Natürlichkeit.Ziel ist es, Wohnräumen sowohl ästhetische Ruhe als auch funktionalen Mehrwert zu verleihen."
+    },
+    "smartfarben": {
+      "description": "Smartfarben ist eine kreative Marke im Bereich Kunst und Hobby, die über smartfarben.de aktiv ist und mit einem breiten Produktsortiment Kinder, junge Künstler:innen, Hobbybegeisterte und Lehrkräfte inspiriert. Die Marke vereint Produkte unterschiedlicher Hersteller wie Rich Hobby und Funny Kidy unter einem Dach und bietet ihren Kund:innen dadurch sowohl Vielfalt als auch Qualität.Smartfarben versteht Kunst und kreatives Arbeiten nicht als Ausnahme, sondern als einen selbstverständlichen und freudvollen Teil des Alltags."
+    }
+  },
+  "brandsPage": {
+    "hero": {
+      "tag": "EIGENE BRANDS & PORTFOLIO",
+      "title": "Praxisnahe Expertise durch eigene Erfolgsgeschichten",
+      "description": "Wir beraten nicht nur, wir setzen um. Als Markeneigentümer und Operatoren verstehen wir die Nuancen des Marktes aus erster Hand. Unsere eigenen Brands sind der Beweis für die Wirksamkeit unserer Strategien."
+    },
+    "nordicSchiller": {
+      "category": "PREMIUM HOME & KITCHEN",
+      "slogan": "Designing Harmony for Your Home",
+      "description": "Nordic Schiller ist eine Lifestyle-Marke, die von der skandinavischen Designphilosophie inspiriert ist und mit minimalistischen, zeitlosen Produkten Wohnräume aufwertet. Das Sortiment reicht von Glaswaren und Textilien über dekorative Elemente bis hin zu funktionalen Haushaltsprodukten. Die Markenidentität von Nordic Schiller basiert auf den Werten Schlichtheit, Qualität und Natürlichkeit. Ziel ist es, Wohnräumen sowohl ästhetische Ruhe als auch funktionalen Mehrwert zu verleihen. Mit langlebigen und nachhaltigen Produkten schafft Nordic Schiller eine warme, harmonische und entspannte Atmosphäre für moderne Wohnwelten. Die visuelle und inhaltliche Ausrichtung der Marke ist geprägt von der Gelassenheit des skandinavischen Lebensstils und einer starken Verbundenheit zur Natur. Nordic Schiller versteht sich nicht nur als Wohnmarke, sondern als ein Erlebnis, das den Alltag entschleunigt und inspiriert. Der Slogan \"Designing Harmony for Your Home\" fasst diese Vision zusammen: Harmonie und Balance im Wohnraum bewusst zu gestalten. Nordic Schiller ist eine Lifestyle-Marke, die für den europäischen Markt von HafenX entwickelt und operativ geführt wird.",
+      "feature1": "Explosives Wachstum auf Amazon & Shopify",
+      "feature2": "Marktführende Kundenzufriedenheit",
+      "box1Title": "Minimalismus",
+      "box1Desc": "Klarheit in Design & Funktion.",
+      "box2Title": "HafenX Management",
+      "box2Desc": "100% In House Steuerung.",
+      "button": "Marke entdecken",
+      "hero": {
+        "tag": "PREMIUM BRAND CASE STUDY",
+        "title": "Nordic Schiller",
+        "subtitle": "Eleganz trifft Effizienz",
+        "description": "Wie HafenX die Lifestyle-Marke Nordic Schiller durch strategische Logistik und Shopify-Optimierung zum Kategoriesieger skalierte.",
+        "shopifyButton": "Website besuchen",
+        "amazonButton": "Website besuchen"
+      },
+      "stores": {
+        "title": "Unsere Stores",
+        "description": "Entdecken Sie Nordic Schiller auf unseren offiziellen Verkaufskanälen",
+        "visit": "Website besuchen",
+        "shopify": {
+          "title": "Shopify Store",
+          "description": "Besuchen Sie unseren offiziellen Shopify Store für hochwertige Home & Kitchen Produkte mit skandinavischem Design."
+        },
+        "amazon": {
+          "title": "Amazon Brand Store",
+          "description": "Entdecken Sie unser vollständiges Sortiment auf Amazon mit Prime-Versand und exklusiven Angeboten."
+        }
+      },
+      "metrics": {
+        "revenue": "UMSATZWACHSTUM YOY",
+        "rating": "KUNDENBEWERTUNG",
+        "markets": "MÄRKTE IN EUROPA",
+        "costs": "LOGISTIKKOSTEN"
+      },
+      "philosophie": {
+        "tag": "DIE PHILOSOPHIE",
+        "title": "Skandinavischer Minimalismus & Lebensgefühl",
+        "paragraph1": "Nordic Schiller tritt mit der Vision an, minimalistisches skandinavisches Design für jedermann zugänglich zu machen. Die Marke verkörpert Ruhe, Funktionalität und die zeitlose Ästhetik des Nordens.",
+        "paragraph2": "HafenX übernahm die ganzheitliche Steuerung. Durch die Kombination aus physischer Fulfillment-Exzellenz und digitaler Verkaufsoptimierung verwandeln wir die operativen Engpässe in Wettbewerbsvorteile.",
+        "cta": "MARKE ENTDECKEN"
+      },
+      "sortiment": {
+        "tag": "SORTIMENT",
+        "title": "Kuratiertes Design für jeden Raum.",
+        "subtitle": "VON FILIGRANEM GLAS BIS HIN ZU TEXTILIEN, DIE WÄRME SPENDEN - NORDIC SCHILLER SCHAFFT SYNERGIEN ZWISCHEN FORM UND FUNKTION.",
+        "glasware": {
+          "title": "Glasware",
+          "description": "Präzision in jeder Kurve. Mundgeblasene Eleganz für den täglichen Genuss."
+        },
+        "textiles": {
+          "title": "Textiles",
+          "description": "Auslese Materialien, die ein Gefühl von Wärme und Komfort vermitteln."
+        },
+        "decor": {
+          "title": "Decor",
+          "description": "Akzente setzen ohne zu überladen. Minimalistische Eleganz für jeden Raum."
+        }
+      },
+      "story": {
+        "title1": "Vom Nischenplayer zur",
+        "title2": "Lifestyle-Ikone",
+        "paragraph1": "Nordic Schiller trat mit der Vision an, minimalistisches skandinavisches Design für jedermann zugänglich zu machen. Doch schnelles Wachstum brachte operative Komplexität: Überforderte Logistikketten und eine ungenutzte technische Basis bremsten das Potenzial.",
+        "paragraph2": "HafenX übernahm die ganzheitliche Steuerung. Durch die Kombination aus physischer Fulfillment-Exzellenz und digitaler Verkaufsoptimierung verwandelten wir die operativen Engpässe in Wettbewerbsvorteile.",
+        "quote": "HafenX ist nicht nur ein Dienstleister, sondern das operative Rückgrat, das uns erlaubt hat, uns rein auf das Design und unsere Marke zu konzentrieren.",
+        "quoteAuthor": "NORDIC SCHILLER MANAGEMENT"
+      },
+      "implementation": {
+        "title": "Strategische Umsetzung",
+        "subtitle": "Ein holistischer Ansatz für nachhaltiges E-Commerce Wachstum."
+      },
+      "services": {
+        "fulfillment": {
+          "number": "01",
+          "title": "HafenX Fulfillment",
+          "description": "Implementierung eines PAN-EU Fulfillment-Netzwerks. Durch unsere Hubs in DE und UK konnten die Lieferzeiten auf unter 48h reduziert und die Versandkosten drastisch gesenkt werden."
+        },
+        "shopify": {
+          "number": "02",
+          "title": "Shopify-Optimierung",
+          "description": "UX-Audit und Conversion-Rate-Optimierung. PIM/ERP-Integration von automatisierten Bestandsabgleichen über PlentyOne zur Vermeidung von Out-of-Stock Situationen."
+        },
+        "amazon": {
+          "number": "03",
+          "title": "Amazon PPC Excellence",
+          "description": "KI-gesteuerte Werbekampagnen zur Maximierung des ROAS. Gezielte Eroberung von Marktanteilen in der Kategorie 'Nordic Living' durch datengetriebene Gebotsstrategien."
+        }
+      },
+      "excellence": {
+        "title": "Operative Exzellenz trifft auf *kreative Vision*.",
+        "description": "Die Marke Nordic Schiller wurde von HafenX entwickelt und wird heute operativ vollumfänglich gemanagt. Diese tiefe Integration erlaubt es, Designentscheidungen direkt mit Logistik- und Vertriebsdaten zu koppeln."
+      },
+      "cta": {
+        "title": "Erzielen Sie ähnliche Erfolge für Ihre Marke",
+        "description": "Lassen Sie uns gemeinsam prüfen, welches nächste Level HafenX Ihre Marke haben kann. Wir analysieren Ihr Potenzial kostenfrei.",
+        "button1": "STRATEGIEGESPRÄCH BUCHEN",
+        "button2": "WEBSITE BESUCHEN"
+      }
+    },
+    "smartfarben": {
+      "category": "ARTS, CRAFTS & HOBBY",
+      "slogan": "Color Your Imagination!",
+      "description": "Smartfarben ist eine kreative Marke im Bereich Kunst und Hobby, die über smartfarben.de aktiv ist und mit einem breiten Produktsortiment Kinder, junge Künstler:innen, Hobbybegeisterte und Lehrkräfte inspiriert.",
+      "box1Title": "Kreative Vielfalt",
+      "box1Desc": "Von Kunstbedarf bis Hobby – ein Sortiment für Künstler:innen, Kinder und Lehrkräfte.",
+      "box2Title": "Multi-Brand Excellence",
+      "box2Desc": "Rich Hobby und Funny Kidy unter einem Dach – zentral gesteuert, überall präsent.",
+      "button": "Marke entdecken",
+      "hero": {
+        "title": "Smartfarben",
+        "tag": "HafenX x Smartfarben",
+        "headline1": "Color Your",
+        "headline2": "Imagination!",
+        "description": "Vom kreativen Hobby bis zur professionellen Kunst: Wie Smartfarben unter dem Dach von HafenX eine lebendige Community für Bildung und Kunst erschaffen hat.",
+        "richHobby": "Rich Hobby",
+        "richHobbySub": "PREMIUM ART SUPPLIES",
+        "funnyKidy": "Funny Kidy",
+        "funnyKidySub": "CREATIVE EDUCATION",
+        "cta": "Marke entdecken",
+        "communityMetric": "Community +10K",
+        "overlay": "Emotionale Verbindung durch Bildung & Kunst."
+      },
+      "challenge": {
+        "tag": "DIE HERAUSFORDERUNG",
+        "title": "Wenn Kreativität auf komplexe Logistik trifft.",
+        "intro": "E-Commerce für Farben, Lacke und Künstlerbedarf erfordert mehr als Standard-Logistik: Sicherheit, Präzision und Multi-Brand-Steuerung müssen nahtlos zusammenwirken.",
+        "gefahrgut": {
+          "title": "Gefahrgut-Anforderungen",
+          "description": "Lagerung und Versand von Gefahrstoffen gemäß ADR. Zertifizierte Prozesse für sicheren Transport von Farben und Lacken."
+        },
+        "gebinde": {
+          "title": "Sensible Gebinde",
+          "description": "Leckage-sicherer Versand schwerer Gebinde. Optimierte Verpackung für empfindliche Kunstmaterialien."
+        },
+        "multibrand": {
+          "title": "Multi-Brand Management",
+          "description": "Echtzeit-Steuerung von Rich Hobby und Funny Kidy über alle Kanäle. Einheitliche Datenbasis, zentrales Bestandsmanagement."
+        },
+        "skalierbarkeit": {
+          "title": "Skalierbarkeit",
+          "description": "Plötzliche Nachfragespitzen meistern – ohne Fulfillment-Engpässe. Flexibles Lager- und Kapazitätsmanagement."
+        }
+      },
+      "infrastruktur": {
+        "tag": "DIE HAFENX-INFRASTRUKTUR",
+        "title": "Maßgeschneidertes Ökosystem für Smartfarben.",
+        "intro": "HafenX stellt die logistische Basis bereit, auf der Smartfarben wächst: Von zertifiziertem Chemical-Fulfillment bis zur nahtlosen Multi-Channel-Anbindung.",
+        "block1": {
+          "number": "01",
+          "title": "Spezialisiertes Chemical-Fulfillment",
+          "description": "Zertifiziertes Gefahrgut-WMS, ADR-konforme Prozesse und sichere Lagerung. Versand von Farben, Lacken und chemischen Produkten ohne Abstriche bei Qualität und Compliance."
+        },
+        "block2": {
+          "number": "02",
+          "title": "Multi-Channel Sync via PlentyOne",
+          "description": "Zentralisierte Steuerung von Amazon, eBay und Onlineshop. Echtzeit-Bestandsabgleich, automatisierte Bestellabwicklung und einheitliche Datenbasis."
+        }
+      },
+      "ergebnisse": {
+        "tag": "DIE ERGEBNISSE",
+        "title": "Wachstum mit Farbe & System.",
+        "revenue": "UMSATZSTEIGERUNG",
+        "costs": "LOGISTIKKOSTEN",
+        "reliability": "LIEFERTREUE",
+        "cycle": "FULFILLMENT-CYCLE",
+        "richHobbyDesc": "Fokus auf Profi-Qualität und Leidenschaft tiefer Künstler:innen.",
+        "funnyKidyDesc": "Pädagogische Ansätze und spielerische Kreativität für Kinder.",
+        "yourBrand": "IHRE MARKE HIER",
+        "communityDesc": "Regelmäßige Workshops und Austauschformate.",
+        "quote": "HafenX hat nicht nur unsere Logistikprobleme gelöst, sondern ein System geschaffen, das mit unserem Wachstum mithalten kann. Die Expertise im Umgang mit Gefahrgut und schweren Sendungen ist unschätzbar.",
+        "quoteRole": "Multi-Brand E-Commerce Director",
+        "quoteAuthor": "Gründer von Smartfarben"
+      },
+      "metrics": {
+        "revenue": "UMSATZWACHSTUM YOY",
+        "rating": "KUNDENBEWERTUNG",
+        "markets": "MÄRKTE IN EUROPA",
+        "costs": "LOGISTIKKOSTEN"
+      },
+      "story": {
+        "title1": "Von der Herausforderung zur",
+        "title2": "Lösung",
+        "paragraph1": "Smartfarben trat mit der Vision an, hochwertige Kunstmaterialien für Künstler und Hobbyisten zugänglich zu machen. Doch das Segment brachte einzigartige Herausforderungen: Gefahrgutabwicklung, schwere Sendungen, komplexe Retourenprozesse und spezielle Lageranforderungen.",
+        "paragraph2": "HafenX entwickelte maßgeschneiderte Lösungen für jede Herausforderung. Durch spezialisierte Gefahrgutabwicklung, optimierte Verpackungslösungen und intelligente Retourenvermeidung schufen wir ein skalierbares System, das Wachstum ohne operative Komplexität ermöglicht.",
+        "quote": "HafenX hat nicht nur unsere Logistikprobleme gelöst, sondern ein System geschaffen, das mit unserem Wachstum mithalten kann. Die Expertise im Umgang mit Gefahrgut und schweren Sendungen ist unschätzbar."
+      },
+      "implementation": {
+        "title": "Strategische Umsetzung",
+        "subtitle": "Spezialisierte Lösungen für komplexe logistische Herausforderungen."
+      },
+      "services": {
+        "hazmat": {
+          "title": "Gefahrgutabwicklung",
+          "description": "Professionelle Handhabung und Versand von Gefahrstoffen gemäß ADR-Vorschriften. Zertifizierte Prozesse für sicheren Transport von Farben, Lacken und chemischen Produkten."
+        },
+        "fulfillment": {
+          "title": "Spezialisiertes Fulfillment",
+          "description": "Optimierte Verpackungslösungen für schwere und empfindliche Kunstmaterialien. Effiziente Lagerhaltung mit speziellen Anforderungen für Temperatur und Feuchtigkeit."
+        },
+        "returns": {
+          "title": "Retourenvermeidung",
+          "description": "Intelligente Prozesse zur Minimierung von Retouren bei schweren Sendungen. Präventive Maßnahmen und optimierte Verpackung reduzieren Rücksendungen um über 40%."
+        }
+      },
+      "stores": {
+        "title": "Unser Store",
+        "description": "Entdecken Sie Smartfarben auf unserem offiziellen Shopify Store",
+        "visit": "Store besuchen",
+        "shopify": {
+          "title": "Shopify Store",
+          "description": "Besuchen Sie unseren offiziellen Shopify Store für hochwertige Kunstmaterialien, Farben, Marker und Zubehör für Künstler und Hobbyisten."
+        }
+      },
+      "cta": {
+        "title": "Ihre Marke, unsere Expertise.",
+        "description": "Gemeinsam meistern wir die logistischen Hürden Ihres E-Commerce – von Gefahrgut bis Multi-Brand. Lassen Sie uns sprechen.",
+        "button1": "Jetzt anfragen →",
+        "button2": "Services ansehen"
+      }
+    },
+    "treat": {
+      "tag": "UNSER VERSPRECHEN",
+      "title": "Wir behandeln Ihre Marke wie unsere eigene.",
+      "paragraph1": "In der Zusammenarbeit mit HafenX profitieren Sie von unserer doppelten Perspektive: Wir sind sowohl erfahrene Dienstleister als auch leidenschaftliche Markeneigentümer.",
+      "paragraph2": "Jede strategische Entscheidung, die wir für Ihr Portfolio treffen, basiert auf Methoden, die wir bei Nordic Schiller oder Smartfarben perfektioniert haben. Tiefgreifende Analysen und operative Exzellenz sind bei uns kein Versprechen, sondern gelebter Alltag.",
+      "benefit1": {
+        "title": "Tiefe Analysen",
+        "description": "Strategische Datennutzung für maximalen ROI."
+      },
+      "benefit2": {
+        "title": "Operative Tiefe",
+        "description": "Vollständige Kontrolle der Lieferkette."
+      },
+      "benefit3": {
+        "title": "Gleiche Sorgfalt",
+        "description": "Ihr Erfolg ist unsere persönliche Mission."
+      },
+      "benefit4": {
+        "title": "Skalierbarkeit",
+        "description": "Wachstum ohne operative Schmerzen."
+      }
+    },
+    "cta": {
+      "title": "Wollen Sie Teil der Erfolgsgeschichte werden?",
+      "description": "Lassen Sie uns besprechen, wie wir Ihre Marke mit der gleichen Leidenschaft skalieren können.",
+      "button": "Strategiegespräch buchen"
+    }
+  },
+  "kabilitaeten": {
+    "hero": {
+      "tag": "UNSERE KOMPETENZEN",
+      "title1": "Europaweiten Handel ganzheitlich steuernde",
+      "title2": "operative Kompetenz.",
+      "title": "Europaweiten Handel ganzheitlich steuernde operative Kompetenz",
+      "description": "HafenX ist nicht nur ein beratender Wegweiser, sondern eine in Deutschland ansässige Handelsorganisation, die Verkaufs-, Betriebs- und Skalierungsprozesse im europäischen Markt aktiv und operativ steuert.Auf dieser Seite finden Sie nicht, was wir versprechen, sondern was wir tatsächlich umsetzen können.",
+      "subtitle": "Bu sayfada ne vaat ettiğimizi değil, neleri gerçekten yapabildiğimizi bulacaksınız."
+    },
+    "marketplace": {
+      "tag": "KOMMERZIELLE OPERATIONEN",
+      "title": "Europäische Marktplatz-Operationen",
+      "description": "Auf führenden europäischen Marktplätzen wie Amazon, OTTO, Kaufland, eBay, bol.com, eMAG und METRO.de richten wir Vertriebskanäle nicht nur ein, sondern betreiben sie aktiv und operativ.",
+      "subtitle": "Jeder Marktplatz verfügt über eigene Regulierungen, Content-Standards, Werbemechaniken und Kundenerwartungen. HafenX besitzt die operative Disziplin und Erfahrung, um diese Unterschiede plattformspezifisch und effizient zu steuern.",
+      "areas": {
+        "title": "Unsere operativen Verantwortungsbereiche:",
+        "item1": "Eröffnung von Marktplatzkonten und strukturierter Kanalaufbau",
+        "item2": "Standardisierung von Produktdaten, Inhalten und Bildmaterial",
+        "item3": "Plattformspezifische Preis- und Kampagnensteuerung",
+        "item4": "Werbe-, Sichtbarkeits- und Performance-Optimierung",
+        "item5": "Kundenkommunikation, Retourenmanagement und After-Sales-Prozesse"
+      },
+      "conclusion": "Multichannel-Marktplatzmanagement in Europa ist keine Integration, sondern eine Vollzeit-Operation. Diese Operation übernimmt HafenX.",
+      "card1Title": "Operative Marktplatzführerschaft",
+      "card2Title": "Internationale Steuer- und Mehrwertsteuerkonformität",
+      "card2Desc": "Wir steuern pan-europäische VAT-Compliance- und Steueroptimierungsprozesse und stellen die vollständige steuerliche Konformität im internationalen Handel sicher.",
+      "card3Title": "Algorithmische SEO & Lokalisierung",
+      "card3Desc": "Plattformspezifische Algorithmusoptimierung und mehrsprachiges Content-Management für maximale Sichtbarkeit in lokalen Märkten."
+    },
+    "erp": {
+      "tag": "TECHNISCHE EXZELLENZ",
+      "title": "ERP- & Integrationskompetenz",
+      "badge": "(Offizieller PlentyOne Certified Partner)",
+      "description": "ERP ist das Rückgrat des europäischen Handels. HafenX implementiert ERP-Systeme nicht nur technisch, sondern transformiert sie – basierend auf jahrelanger operativer Praxiserfahrung – in funktionierende, skalierbare Strukturen.",
+      "subtitle": "Als offizieller PlentyOne Certified Partner planen und steuern wir Marktplatzintegrationen, B2B-Plattformen und Multichannel-Vertriebsinfrastrukturen end-to-end.",
+      "scope": {
+        "title": "Unser Leistungsumfang:",
+        "item1": "Installation und Konfiguration von PlentyOne ERP",
+        "item2": "Integration mehrerer Marktplätze",
+        "item3": "Steuerung von Beständen, Aufträgen, Preisen und Datenflüssen",
+        "item4": "Aufbau von B2C- und B2B-Systemarchitekturen",
+        "item5": "Technischer Support auf Deutsch, Englisch und Türkisch"
+      },
+      "conclusion": "Unternehmen ohne ERP-Kompetenz sind in Europa nicht skalierbar. Wir schaffen diese Skalierungsebene.",
+      "card1Title": "Offizieller PlentyOne Certified Partner",
+      "card2Title": "Zentrale Bestandsverwaltung",
+      "card2Desc": "Echtzeit-Bestandssynchronisation und automatische Auftragsabwicklung über alle Kanäle.",
+      "card3Title": "Automatische Datenanalyse",
+      "card3Desc": "Datenfluss-Management für KI-gestützte Berichterstattung und Performance-Optimierung."
+    },
+    "fulfillment": {
+      "tag": "PHYSISCHE INFRASTRUKTUR",
+      "title": "Pan-europäische Fulfillment- & Logistikkompetenz",
+      "description": "E-Commerce ist ohne Logistik nicht nachhaltig. HafenX ist keine Struktur, die Logistik von außen steuert, sondern ein operativer Akteur innerhalb der logistischen Prozesse.",
+      "subtitle": "Mit unserer lagerbasierten Infrastruktur in Deutschland und einem pan-europäischen Logistiknetzwerk übernehmen wir Lagerung, Kommissionierung, Versand und Retouren end-to-end.",
+      "infrastructure": {
+        "title": "Unsere Fulfillment-Infrastruktur:",
+        "item1": "Integriertes Warehouse-Management mit MYSYS Software",
+        "item2": "Operative Standorte in Deutschland, Rumänien und Großbritannien",
+        "item3": "Rahmenverträge mit DHL für über 1 Million Sendungen jährlich",
+        "item4": "Plattformspezifische Verpackungs- und Etikettierungsprozesse",
+        "item5": "Retouren- und After-Sales-Prozessmanagement"
+      },
+      "conclusion": "Ist Logistik nicht unter Kontrolle, ist Wachstum nicht skalierbar.",
+      "hub1Tag": "HAUPTHUB: DEUTSCHLAND",
+      "hub1Title": "ZENTRALE VERTEILUNG (DE)",
+      "hub1Desc": "Lagerbasierte Hauptoperation in Deutschland und pan-europäisches Verteilnetz.",
+      "hub2Tag": "OST-HUB: RUMÄNIEN",
+      "hub2Title": "OSTEUROPA-OPERATION (RO)",
+      "hub2Desc": "Rumänien-basierte Osteuropa-Operation und regionale Verteilung.",
+      "hub3Tag": "UK-GATEWAY",
+      "hub3Title": "POST-BREXIT UK (LONDON)",
+      "hub3Desc": "Spezielle Operation und Zollprozesse für den britischen Markt.",
+      "mysysLink": "MYSYS INTEGRIERTES SYSTEM"
+    },
+    "multichannel": {
+      "tag": "VERTRIEBSSTRATEGIE",
+      "title": "Multichannel-Vertrieb & Markenskalierung",
+      "description": "Wir machen Marken nicht von einer einzelnen Plattform abhängig. Stattdessen entwickeln wir eine ausbalancierte Vertriebsarchitektur zwischen Marktplätzen, markeneigenen Webshops und B2B-Kanälen.",
+      "channels": {
+        "title": "Von uns gesteuerte Vertriebskanäle:",
+        "item1": "Amazon EU & UK",
+        "item2": "Europäische Marktplätze",
+        "item3": "Markenbasierte B2C-Webshops auf Shopify",
+        "item4": "B2B-Vertriebsplattformen"
+      },
+      "conclusion": "Kanalvielfalt steigert nicht nur das Verkaufsvolumen, sondern ermöglicht Risikominimierung und nachhaltiges Wachstum."
+    },
+    "shopify": {
+      "title": "Shopify-basierte E-Commerce-Infrastrukturen",
+      "badge": "(Offizieller Shopify Partner)",
+      "description": "Als offizieller Shopify Partner bauen wir vertriebsbereite, skalierbare und ERP-integrierte E-Commerce-Infrastrukturen auf.",
+      "subtitle": "Die aufgebauten Shops werden nicht nur visuell, sondern auch in Bezug auf Logistik, Bestand und Betrieb für den europäischen Markt konfiguriert.",
+      "focus": {
+        "title": "Unsere Schwerpunkte:",
+        "item1": "Kategoriebasierte E-Commerce-Strukturen",
+        "item2": "Hochmargen-fokussierte Konfigurationen",
+        "item3": "ERP- und Logistikintegration",
+        "item4": "Mehrsprachige und multivalutafähige Infrastrukturen"
+      }
+    },
+    "b2b": {
+      "title": "B2B-Handel & Großhandelsinfrastrukturen",
+      "description": "B2B-Verkauf im europäischen Markt erfordert eigene Expertise. HafenX plant und betreibt maßgeschneiderte B2B-Handelsinfrastrukturen für Hersteller und Distributoren.",
+      "solutions": {
+        "title": "Unsere B2B-Lösungen:",
+        "item1": "Kategoriespezifische B2B-Websites",
+        "item2": "Großhandelspreise und Kundensegmentierung",
+        "item3": "Auftrags-, Lager- und Versandorganisation",
+        "item4": "ERP- und Logistikintegration"
+      },
+      "conclusion": "Bei B2B sind Geschwindigkeit, Transparenz und operative Klarheit entscheidend. Wir gestalten diese Struktur von Anfang bis Ende."
+    },
+    "ai": {
+      "title": "KI-gestützte Preisfindung & Optimierung",
+      "description": "Die manuelle Verwaltung von Tausenden von Produkten auf mehreren Plattformen ist nicht möglich. HafenX wendet KI-gestützte Systeme für Preisfindung und Rentabilitätsoptimierung an.",
+      "advantages": {
+        "title": "Unsere Vorteile:",
+        "item1": "Automatische Preisfindung auf Basis von Wettbewerbsanalysen",
+        "item2": "Plattformbasierte Preisstrategien",
+        "item3": "Gewinnmargen- und Performance-Optimierung"
+      },
+      "conclusion": "Strukturen, die Preise manuell verwalten, sind nicht skalierbar. Wir bauen das System auf."
+    },
+    "dropshipping": {
+      "title": "Dropshipping- & Lagerlose Verkaufsmodelle",
+      "description": "Produkte aus dem HafenX-Sortiment können auf Ihren eigenen Plattformen und Webshops ohne Lagerhaltung zum Verkauf angeboten werden.",
+      "subtitle": "In diesem Modell, das vertriebsfähig direkt aus Deutschland und ohne Vorabinvestition in Warenbestand operiert, übernimmt HafenX die vollständige Verantwortung für Produkt, Bestand und Logistikprozesse."
+    },
+    "closing": {
+      "manifestoTag": "OPERATIVES MANIFEST",
+      "title": "Dies ist keine Dienstleistungsliste",
+      "description": "HafenX stellt seine Kapazitäten nicht beliebig zur Verfügung. Unsere operativen Fähigkeiten widmen wir den richtigen Produkten, den richtigen Marken und langfristigen Partnerschaften.",
+      "subtitle": "Diese Struktur ist nicht für kurzfristige Projekte ausgelegt, sondern für nachhaltigen und skalierbaren Handel in Europa.",
+      "cta": "Um zu verstehen, wie wir zusammenarbeiten: → Unser Kooperationsmodell"
+    },
+    "ctaBanner": {
+      "title": "Möchten Sie erfahren, wie wir zusammenarbeiten?",
+      "description": "Erkunden Sie unsere Handelsstruktur und unser Kooperationsmodell.",
+      "button": "Unser Kooperationsmodell"
+    }
+  },
+  "werWirSind": {
+    "hero": {
+      "tag": "PHILOSOPHIE & STRUKTUR",
+      "title": "Wer wir sind–",
+      "titleHighlight": "Wo wir im europäischen Handel stehen",
+      "paragraph1": "Der europäische Handel befindet sich in einem tiefgreifenden Wandel. Digitale Transformation, globale Vernetzung, regulatorische Rahmenbedingungen, technologische Sprünge und die Erwartung nach Geschwindigkeit und Transparenz prägen die Landschaft.",
+      "paragraph2": "HafenX entstand als Orchestrierung von Vertrauen, Technologie und physischer Exzellenz. Wir verstehen Handel nicht nur als Transaktion, sondern als komplexes System aus Prozessen, Verantwortlichkeiten und Chancen."
+    },
+    "organization": {
+      "tag": "DIE ORGANISATION",
+      "title": "Was für eine Organisation ist HafenX?",
+      "description1": "HafenX ist eine in Deutschland ansässige Handels- und Operationsorganisation, die traditionelle kaufmännische Kompetenz mit moderner digitaler Infrastruktur verbindet. Wir sind keine reine Dienstleistungsagentur, sondern Schöpfer von Handelsstrukturen.",
+      "description2": "Unser Verständnis von 'Handel' umfasst zwei Dimensionen:",
+      "tradeInfrastructure": {
+        "title": "Handel als Infrastruktur",
+        "description": "Wir sehen Warenverkehr als komplexes Netzwerk aus präzisen digitalen und physischen Prozessen. Jede Transaktion, jeder Transport, jede Lagerbewegung ist Teil eines größeren Systems, das wir optimieren und skalieren."
+      },
+      "tradeResponsibility": {
+        "title": "Handel als Verantwortung",
+        "description": "Wir übernehmen operative Verantwortung für die Güter unserer Partner in volatilen Märkten. Compliance, Qualitätssicherung und regulatorische Exzellenz sind keine Nebensache, sondern Kern unserer Identität."
+      },
+      "keyTakeaway": "Als aktiver Partner setzen wir auf Augenhöhe. Wir sind keine passiven Zuschauer, sondern bringen uns mit eigenem Kapital, tiefer Branchenexpertise und einer unermüdlichen Hands-on-Mentalität in jede Geschäftsbeziehung ein."
+    },
+    "rationale": {
+      "tag": "UNSERE EXISTENZBERECHTIGUNG",
+      "title": "Warum gibt es HafenX?",
+      "description1": "HafenX wurde als Antwort auf eine Marktlücke gegründet: die Verbindung zwischen strategischer Beratung und operativer Umsetzung im grenzüberschreitenden Handel.",
+      "quote": "Internationaler Handel gleicht manchmal einer ruhigen See, doch unter der Oberfläche wirken komplexe Strömungen, die ein Schiff schnell vom Kurs abbringen können.",
+      "description2": "Unsere Mission ist es, diese Strömungen zu navigieren und Unternehmen dabei zu helfen, den europäischen Markt als Heimat zu sehen – nicht als fremdes Terrain. Wir konzentrieren uns auf unternehmerisches Potenzial, nicht auf geografische Grenzen."
+    },
+    "brandIdentity": {
+      "tag": "MARKENIDENTITÄT",
+      "title": "Die Bedeutung des Namens HafenX",
+      "hafen": {
+        "number": "01.",
+        "title": "Der Hafen",
+        "description": "Ein Hafen ist Stabilität, Sicherheit und ein sicherer Ort für Handel. Er verbindet Kontinente, ermöglicht Austausch und bietet Schutz vor den Unwägbarkeiten der offenen See. In unserem Namen steht 'Hafen' für die Zuverlässigkeit und das Fundament, das wir unseren Partnern bieten."
+      },
+      "x": {
+        "number": "02.",
+        "title": "Das X",
+        "description": "Das 'X' steht für das Variable, das Unbekannte, das Potenzial. Es ist der Multiplikator, der Technologie, Innovation und Skalierung symbolisiert. Das X transformiert lineares Wachstum in exponentielles Wachstum."
+      },
+      "summary": "Zusammen bilden sie unsere Philosophie: Wir geben Ihnen die Sicherheit eines festen Hafens, während wir gemeinsam mit Ihnen das X – Ihr volles Potenzial – auf dem europäischen Markt erschließen. Wie ein Leuchtturm im Nebel geben wir die Richtung vor und sorgen für eine sichere Passage."
+    },
+    "sustainability": {
+      "tag": "WIE WIR SCHAFFEN",
+      "title": "Nachhaltigkeit über Schnelligkeit",
+      "description": "Wir optimieren für Jahrzehnte, nicht für Quartale. Unser Fokus liegt auf langfristiger Nachhaltigkeit, nicht auf schnellen Gewinnen. Ökologische und wirtschaftliche Verantwortung gehen Hand in Hand. Wir glauben an Partnerschaften, die Bestand haben."
+    },
+    "rightPartner": {
+      "tag": "DER RICHTIGE PARTNER",
+      "title": "Für wen wir der richtige Partner sind",
+      "description": "HafenX ist selektiv bei der Auswahl unserer Partner. Wir suchen Unternehmen, die exzellenten Handel als strategischen Vorteil sehen, nicht nur als Kostenfaktor. Wir arbeiten mit Visionären und Marken zusammen, die bereit sind, bestehende Strukturen zu hinterfragen, um radikales Wachstum zu erreichen."
+    },
+    "cta": {
+      "title": "Begleiten Sie uns auf dieser Reise.",
+      "description": "Lassen Sie uns gemeinsam die Zukunft des europäischen Handels gestalten. Wir freuen uns darauf, Sie kennenzulernen.",
+      "primaryButton": "Jetzt Gespräch anfragen",
+      "secondaryButton": "Leistungen entdecken"
+    }
+  }
+}

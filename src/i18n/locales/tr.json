@@ -1,0 +1,718 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "leistungen": "Kabiliyetlerimiz",
+    "ueberUns": "Hakkımızda",
+    "werWirSind": "Biz Kimiz",
+    "marktplaetze": "Pazaryerleri",
+    "kontakt": "İletişim",
+    "dienstleistungen": "Kabiliyetlerimiz",
+    "dienstleistungenDesc": "Operatif Kabiliyetler",
+    "shopify": "Shopify & E-Ticaret",
+    "shopifyDesc": "Mağaza Geliştirme",
+    "logistik": "Lojistik & Lokasyonlar",
+    "logistikDesc": "Avrupa Ağı",
+    "alleMarktplaetze": "Tüm Pazaryerleri",
+    "uebersicht": "Genel Bakış",
+    "amazon": "Amazon",
+    "amazonDesc": "FBA & PAN-EU Çözümleri",
+    "markalar": "Markalar",
+    "alleMarkalar": "Tüm Markalar",
+    "markalarDesc": "Kendi Markalarımız",
+    "nordicSchiller": "Nordic Schiller",
+    "smartfarben": "Smartfarben",
+    "caseStudy": "Vaka Çalışması",
+    "gratisErstgespraech": "Ücretsiz İlk Görüşme",
+    "sprache": "Dil"
+  },
+  "hero": {
+    "tag": "AVRUPA TİCARET MÜKEMMELLİĞİ",
+    "title": "HafenX, Avrupa ticaretinde doğru rota, güven ve uzun vadeli büyümeyi temsil eder.",
+    "subtitle": "Sürdürülebilir, yapılandırılmış ve düzenleyici açıdan güncel süreçlerle, Avrupa'da istikrarlı ticaret ve operasyon yapıları oluşturuyoruz.",
+    "ctaPrimary": "ŞİMDİ STRATEJİ GÖRÜŞMESİ AYARLA",
+    "ctaSecondary": "UZMANLIĞIMIZ",
+    "feature1": "PAN-AV STRATEJİSİ",
+    "feature2": "KDV UYUMLULUĞU",
+    "feature3": "ÇOK KANALLI OPERASYONLAR",
+    "compliance": "KVKK UYUMLU"
+  },
+  "stats": {
+    "marktplaetze": "Pazaryeri",
+    "aktiveProdukte": "Aktif Ürün",
+    "bestellungen": "Sipariş",
+    "laender": "Ülke"
+  },
+  "about": {
+    "title": "Küresel Başarınız için",
+    "titleHighlight": "Güvenli Bir Liman",
+    "description": "HafenX, istikrar ve sınırsız potansiyeli temsil eder. Karmaşık bir e-ticaret dünyasında, şirketinizi Avrupa pazarlarında güvenle yönlendiriyoruz.",
+    "stabilitaet": "İstikrar",
+    "stabilitaetDesc": "AB'de sürdürülebilir büyüme için temeliniz.",
+    "innovation": "İnovasyon",
+    "innovationDesc": "AI desteği ile modern teknoloji yaklaşımı."
+  },
+  "services": {
+    "title": "Hizmetlerimiz",
+    "multiChannel": {
+      "title": "Çok Kanallı Satış",
+      "description": "Amazon EU & UK, Otto, Kaufland, eBay ve daha fazlasında varlık. Markanızı optimal şekilde konumlandırıyoruz."
+    },
+    "shopify": {
+      "title": "Shopify E-Ticaret",
+      "description": "Markanız için özel olarak optimize edilmiş ve güçlü satışlar için tasarlanmış yüksek karlı Shopify mağazaları."
+    },
+    "b2b": {
+      "title": "B2B Çözümleri",
+      "description": "Depolama ve nakliye organizasyonu dahil toptan ticaret için özel B2B platformları."
+    },
+    "marketing": {
+      "title": "Dijital Pazarlama",
+      "description": "Ürünlerinizin maksimum görünürlüğü için SEO, Google Ads ve Sosyal Medya İçeriği."
+    },
+    "ki": {
+      "title": "AI Fiyat Optimizasyonu",
+      "description": "Binlerce ürün için pazar analizine dayalı otomatik fiyat ayarlamaları."
+    },
+    "fulfillment": {
+      "title": "Fulfillment Hizmetleri",
+      "description": "1 milyondan fazla gönderim kapasitesi ile depolama, paketleme ve iade yönetimi."
+    }
+  },
+  "ueberUnsPage": {
+    "tag": "HAKKIMIZDA",
+    "title": "Avrupa ticareti için güvenilir bir yapı kurmak",
+    "description": "HafenX, Avrupa pazarına odaklı, Almanya merkezli bir ticaret ve operasyon organizasyonudur. Hedefimiz, markalar ve üreticiler için uluslararası ticaret ve e-ticaretin karmaşık yapılarını yönetilebilir, ölçeklenebilir ve sürdürülebilir hale getirmektir.",
+    "highlight": "Sadece danışmanlık yapan bir rehber değil; satış kanallarından dijital altyapılara, lojistikten günlük operatif süreçlere kadar uygulamanın merkezinde yer alan aktif bir iş ortağıyız.",
+    "perspective": {
+      "title": "Bizim Bakış Açımız",
+      "quote": "\"HafenX ile her marka doğru rotayı bulur ve güvenle büyür.\"",
+      "paragraph1": "Avrupa ticareti, dijitalleşmenin hızlandırdığı ancak aynı zamanda daha karmaşık hâle getirdiği çok katmanlı bir yapıdır. Dışarıdan bakıldığında cazip görünen bu pazar, içine girildiğinde yüksek disiplin, doğru altyapı ve sürekli karar alma yetkinliği gerektirir.",
+      "paragraph2": "HafenX, bu gerçeklikten doğmuştur. Amacımız markalara yalnızca yön göstermek değil; güçlü altyapılar, net süreçler ve güvenilir iş ortaklıklarıyla onları gerçek anlamda hedeflerine ulaştırmaktır.",
+      "paragraph3": "Bizim için güven; söylem değil, operasyonel sorumluluktur. Büyüme ise plansız genişleme değil, sürdürülebilir bir stratejidir."
+    },
+    "visionMission": {
+      "sectionTitle": "Vizyon & Misyon",
+      "vision": {
+        "title": "Vizyon",
+        "statement": "Avrupa'nın dijital çağında uluslararası ticaret ve e-ticaret için en güvenilir liman olmak.",
+        "description": "Markalar ve start-up'lara sınır ötesi pazarlara sorunsuz, hızlı ve güvenli erişim sağlayan, dijital dönüşüm, otomasyon ve entegre lojistik çözümleriyle ticaretin geleceğini aktif olarak şekillendiren bir yapı kurmayı hedefliyoruz."
+      },
+      "mission": {
+        "title": "Misyon",
+        "paragraph1": "HafenX'in misyonu, Avrupa pazarına girmek isteyen marka ve üreticilere, kendi girişimci ticaret deneyimimize dayanarak uçtan uca entegre e-ticaret ve operasyon çözümleri sunmaktır.",
+        "paragraph2": "Kendimizi danışmanlıkla sınırlamıyoruz.",
+        "paragraph3": "Satış kanalları, dijital altyapılar, ERP sistemleri, lojistik süreçleri ve günlük operatif süreçleri aktif olarak yöneterek ortaklarımız için riskleri azaltıyor ve sürdürülebilir büyümeyi mümkün kılıyoruz.",
+        "paragraph4": "Bizim için iş birliği, hizmetten fazlası anlamına gelir.",
+        "paragraph5": "Aktif bir ticaret ve operasyon ortağı olmak, temel iddiamızdır."
+      }
+    },
+    "principles": {
+      "sectionTitle": "İlkelerimiz",
+      "intro": "HafenX'te tüm kararlar ve operatif süreçler aşağıdaki temel ilkelere dayanır:",
+      "items": [
+        { "title": "Müşteri Odaklılık", "description": "Müşterilerimizin memnuniyeti ve ihtiyaçları her zaman merkezimizdedir. Gerçek değer yaratmak ve mükemmel bir deneyim sunmak hedefimizdir." },
+        { "title": "Etik & Dürüstlük", "description": "En yüksek etik standartlara göre hareket ediyor, dürüstlük ve samimiyet konusunda taviz vermiyoruz. Dürüstlük, tüm süreçlerimizin temelidir." },
+        { "title": "Şeffaflık", "description": "İletişimimizde ve süreçlerimizde açık, net ve sorumlu bir yaklaşım benimsiyoruz. İlişkilerimizi güvene dayalı kuruyoruz." },
+        { "title": "İnsana Değer Verme", "description": "Çalışanlarımıza, iş ortaklarımıza ve topluma saygıyla yaklaşıyor, ekiplerimizin gelişimini ve refahını destekliyoruz." },
+        { "title": "Çevre ve Doğaya Saygı", "description": "Tüm faaliyetlerimizde çevrenin korunmasına ve doğal kaynakların sorumlu, sürdürülebilir kullanımına dikkat ediyoruz." },
+        { "title": "İnovasyon & Sürekli Gelişim", "description": "Sürekli iyileştirme peşindeyiz, değişime açıklığı destekliyor ve inovasyon ile sürdürülebilir büyümeye odaklı yatırımlar yapıyoruz." },
+        { "title": "Takım Ruhu", "description": "İş birliğinin başarının anahtarı olduğuna inanıyoruz. Birlikte hedeflerimize ulaşıyor, birlikte büyüyor ve takım olarak başarı elde ediyoruz." },
+        { "title": "Adalet & Fırsat Eşitliği", "description": "Adil davranıyor, her türlü ayrımcılığı reddediyor ve fırsat eşitliğini kurumsal kültürümüze yerleştiriyoruz." },
+        { "title": "Mükemmellik", "description": "Ürün ve hizmetlerde en yüksek kaliteyi hedefliyor, detaylara olan odaklılığımızla sürdürülebilir bir rekabet avantajı yaratıyoruz." },
+        { "title": "Sosyal Sorumluluk", "description": "Topluma ve sektöre karşı sorumluluğumuzun farkındayız ve başarıyı sadece ekonomik sonuçlarla değil, yarattığımız değerle de ölçüyoruz." }
+      ]
+    },
+    "founder": {
+      "sectionTitle": "Kurucunun Perspektifi",
+      "name": "Abdullah Yazıcı",
+      "role": "Kurucu & CEO, HafenX UG",
+      "paragraph1": "HafenX'in kuruluşunun çıkış noktası, markaların Avrupa ticaretinde karşılaştığı gerçek operatif zorluklardı. Bu zorlukları anlayan, sorumluluk alan ve operatif süreçlerin merkezinde yer alan bir organizasyon kurmak istedim.",
+      "paragraph2": "Uluslararası ticaret ve e-ticaret dışarıdan çekici görünüyor, ancak pratikte yüksek disiplin, sağlam bir altyapı ve sürekli olarak gerekçeli kararlar alma yeteneği gerektiriyor. HafenX tam da bu gerçeklikten doğdu.",
+      "paragraph3": "Bu yapıyı kurarken her adımı doğrudan operatif ortamda test ettik. ERP sistemlerinden pazaryeri operasyonlarına, lojistikten fiyatlandırmaya kadar tüm süreçleri kendimiz deneyimledik – teorik olarak değil, günlük operasyonun aktif bir parçası olarak.",
+      "paragraph4": "Benim için HafenX kısa vadeli projeler için bir organizasyon değil; uzun vadeli ortaklıklar kuran, riskleri bilinçli yöneten ve Avrupa pazarında sürdürülebilir büyümeyi mümkün kılan bir ticaret yapısıdır.",
+      "paragraph5": "Bugün HafenX, gerçek operatif deneyime, net ilkelere ve sorumluluktan kaçınmayan bir ekibe dayanan bir organizasyonu temsil ediyor. Güvenin, istikrarın ve disiplinli büyümenin tesadüf olmadığını bilen herkes için konumlanmış durumda."
+    },
+    "stillerAbschluss": {
+      "title": "Sessiz Kapanış",
+      "quote": "HafenX ticareti uzaktan anlatmaz; onu içeriden şekillendirir ve yönetir."
+    }
+  },
+  "partners": {
+    "tag": "Pazaryerlerimiz",
+    "title": "Küresel Varlık, Yerel Uzmanlık"
+  },
+  "testimonial": {
+    "quote": "HafenX sayesinde Türk bir üretici olarak ürünlerimizi tüm Avrupa'da başarıyla tanıttık. Uzmanlık ve destek benzersizdi.",
+    "author": "M. Kemal Aydemir",
+    "role": "Genel Müdür"
+  },
+  "cta": {
+    "title": "Bir Sonraki Adıma Hazır mısınız?",
+    "description": "Dijital ticarette güvenli limanınızı birlikte kuralım. Bağlayıcı olmayan bir ilk görüşme için bizimle iletişime geçin.",
+    "button": "Danışmanlık Randevusu Al"
+  },
+  "footer": {
+    "description": "HafenX UG, pan-Avrupa e-ticareti için özel ortağınızdır. Geleneği en son teknolojiyle birleştiriyoruz.",
+    "services": "Hizmetler",
+    "marktplatzAnalyse": "Pazaryeri Analizi",
+    "shopifyDevelopment": "Shopify Geliştirme",
+    "logistikVersand": "Lojistik & Nakliye",
+    "kiStrategie": "AI Stratejisi",
+    "kontakt": "İletişim",
+    "newsletter": "Bülten",
+    "emailPlaceholder": "E-Posta Adresi",
+    "copyright": "© 2024 HafenX UG. Tüm hakları saklıdır.",
+    "impressum": "Yasal Uyarı",
+    "datenschutz": "Gizlilik Politikası",
+    "agb": "Şartlar ve Koşullar",
+    "cookies": "Çerezler"
+  },
+  "legal": {
+    "impressum": "Yasal Uyarı",
+    "impressumTitle": "Yasal Bilgiler (§ 5 TMG)",
+    "impressumCompanyHeading": "Şirket",
+    "impressumCompany": "HafenX UG (sınırlı sorumluluk)\nWankelstr. 5\n71272 Renningen\nAlmanya",
+    "impressumContactHeading": "İletişim",
+    "impressumContact": "Tel.: +49 7159 4591920\nE-posta: sales{'@'}hafenx.com",
+    "impressumRegisterHeading": "Ticaret Sicil",
+    "impressumRegister": "Sicil Mahkemesi: Amtsgericht Stuttgart\nSicil No: HRB 794340\nKDV Kimlik No: DE339105445",
+    "impressumResponsibleHeading": "Genel Müdür",
+    "impressumResponsible": "Abdullah Yazici",
+    "impressumDisputeHeading": "Uyuşmazlık çözümü",
+    "impressumDispute": "Tüketici hakem heyeti önünde bir uyuşmazlık çözüm prosedürüne katılmakla ne yükümlü ne de istekliyiz.",
+    "datenschutzTitle": "Gizlilik Politikası",
+    "datenschutzIntro": "Bu web sitesini kullanırken kişisel verilerinizin işlenmesi hakkında aşağıda sizi bilgilendiriyoruz.",
+    "ds1Title": "1) Giriş ve veri sorumlusunun iletişim bilgileri",
+    "ds2Title": "2) Web sitemizi ziyaret ederken veri toplama",
+    "ds3Title": "3) Barındırma ve İçerik Dağıtım Ağı",
+    "ds4Title": "4) Çerezler",
+    "ds5Title": "5) İletişim",
+    "ds6Title": "6) Web analiz hizmetleri",
+    "ds7Title": "7) Retargeting / Remarketing ve dönüşüm takibi",
+    "ds8Title": "8) Sayfa işlevleri",
+    "ds9Title": "9) Araçlar ve diğerleri",
+    "ds10Title": "10) İlgili kişinin hakları",
+    "ds11Title": "11) Kişisel verilerin saklama süresi",
+    "agbTitle": "Müşteri Bilgileri ile Genel Ticari Koşullar",
+    "agbToc": "İçindekiler",
+    "agb1Title": "1) Kapsam",
+    "agb1_1": "1.1 HafenX UG (sınırlı sorumluluk) (bundan böyle \"Satıcı\") ait bu Genel Ticari Koşullar (\"GTC\"), bir tüketici veya girişimcinin (bundan böyle \"Müşteri\") Satıcının çevrimiçi mağazasında sunulan malların teslimatına ilişkin Satıcı ile akdettiği tüm sözleşmeler için geçerlidir. Müşterinin kendi koşullarının dahil edilmesi aksi kararlaştırılmadıkça reddedilir.",
+    "agb1_2": "1.2 Bu GTC kapsamında tüketici, bir hukuki işlemi ağırlıklı olarak ne ticari ne de serbest mesleki faaliyetine atfedilemeyen amaçlarla sonuçlandıran her gerçek kişidir.",
+    "agb1_3": "1.3 Bu GTC kapsamında girişimci, bir hukuki işlemi ticari veya serbest mesleki faaliyetinin icrasında hareket eden gerçek veya tüzel kişi veya hukuki ehliyete sahip şahıs şirketidir.",
+    "agb2Title": "2) Sözleşmenin Kurulması",
+    "agb2_1": "2.1 Satıcının çevrimiçi mağazasındaki ürün açıklamaları Satıcı adına bağlayıcı teklifler oluşturmaz; Müşterinin bağlayıcı bir teklif sunmasına hizmet eder.",
+    "agb2_2": "2.2 Müşteri, teklifi Satıcının çevrimiçi mağazasına entegre edilmiş çevrimiçi sipariş formu üzerinden verebilir. Seçilen malları sanal alışveriş sepetine koyduktan ve elektronik sipariş sürecini tamamladıktan sonra sipariş işlemini sonlandıran düğmeye tıklayarak Müşteri, sepetteki mallara ilişkin hukuken bağlayıcı bir sözleşme teklifi sunar.",
+    "agb2_3": "2.3 Satıcı, Müşterinin teklifini beş gün içinde Müşteriye yazılı bir sipariş onayı veya metin şeklinde (faks veya e-posta) sipariş onayı göndererek (Müşteriye sipariş onayının ulaşması belirleyicidir) veya sipariş edilen malı Müşteriye teslim ederek (Müşteriye malın ulaşması belirleyicidir) veya Müşteriden siparişini verdikten sonra ödeme talep ederek kabul edebilir. Yukarıdaki alternatiflerden birden fazlası söz konusuysa, sözleşme yukarıdaki alternatiflerden birinin ilk olarak gerçekleştiği anda kurulur. Teklifin kabulü için süre, Müşterinin teklifi göndermesinden sonraki gün başlar ve teklifin gönderilmesini takip eden beşinci günün sonunda biter. Satıcı Müşterinin teklifini belirtilen süre içinde kabul etmezse, bu teklifin reddi sayılır ve Müşteri artık irade beyanına bağlı değildir.",
+    "agb2_4": "2.4 PayPal tarafından sunulan bir ödeme yöntemi seçildiğinde, ödeme işlemi ödeme hizmeti sağlayıcısı PayPal (Europe) S.à r.l. et Cie, S.C.A., 22-24 Boulevard Royal, L-2449 Lüksemburg tarafından gerçekleştirilir.",
+    "agb2_5": "2.5 Satıcının çevrimiçi sipariş formu üzerinden teklif verildiğinde, sözleşme metni sözleşme kurulduktan sonra Satıcı tarafından saklanır ve Müşterinin siparişini göndermesinden sonra Müşteriye metin şeklinde (örn. e-posta, faks veya mektup) gönderilir. Satıcı sözleşme metnini bunun ötesinde erişilebilir kılmaz.",
+    "agb3Title": "3) Cayma Hakkı",
+    "agb3_1": "3.1 Tüketiciler genel olarak cayma hakkına sahiptir.",
+    "agb3_2": "3.2 Cayma hakkı hakkında daha fazla bilgi Satıcının cayma bilgilendirmesinde yer almaktadır.",
+    "agb4Title": "4) Fiyatlar ve Ödeme Koşulları",
+    "agb4_1": "4.1 Satıcının ürün açıklamasında aksine bir hüküm yoksa, belirtilen fiyatlar yasal KDV dahil toplam fiyatlardır.",
+    "agb4_2": "4.2 Ödeme seçenek(ler)i Satıcının çevrimiçi mağazasında Müşteriye bildirilir.",
+    "agb4_3": "4.3 Havale ile ön ödeme kararlaştırılmışsa, taraflar daha sonraki bir vade tarihi kararlaştırmadıkça ödeme sözleşmenin kurulmasından hemen sonra vadeye gelir.",
+    "agb5Title": "5) Teslimat ve Gönderi Koşulları",
+    "agb5_1": "5.1 Satıcı malın gönderimini teklif ediyorsa, aksi kararlaştırılmadıkça teslimat, Satıcının belirttiği teslimat bölgesi dahilinde Müşterinin belirttiği teslimat adresine yapılır.",
+    "agb5_2": "5.2 Malın teslimatı Müşterinin kusuru sayılan nedenlerle başarısız olursa, Müşteri bunun sonucunda Satıcının uğradığı makul maliyetleri taşır.",
+    "agb6Title": "6) Mülkiyetin Saklı Tutulması",
+    "agb6Text": "Satıcı önceden ifa ederse, borçlu alım bedelinin tam ödenesine kadar teslim edilen mal üzerindeki mülkiyeti saklı tutar.",
+    "agb7Title": "7) Ayıplı İfa (Garanti)",
+    "agb7_1": "7.1 Aşağıdaki hükümlerde aksine bir düzenleme olmadığı sürece, yasal ayıp hükümleri uygulanır.",
+    "agb7_2": "7.2 Müşteri girişimci olarak hareket ediyorsa, yasal hükümler şu değişikliklerle uygulanır: Satıcı sonradan ifa türünü seçme hakkına sahiptir. Yeni mallarda ayıplar için zamanaşımı süresi malın tesliminden itibaren bir yıldır. İkinci el mallarda ayıplardan kaynaklanan haklar ve talepler hariç tutulmuştur. Garanti kapsamında ikame teslimat yapıldığında zamanaşımı yeniden başlamaz.",
+    "agb7_3": "7.3 Yukarıdaki sorumluluk sınırlamaları ve süre kısaltmaları, Müşterinin tazminat ve gider iadesi talepleri ile Satıcının ayıbı kasten gizlediği durum için geçerli değildir. Ayrıca olağan kullanım şekline uygun olarak bir yapıda kullanılan ve yapının ayıplılığına neden olan mallar için de geçerli değildir. Sorumluluk sınırlamaları ve süre kısaltmaları, Satıcının dijital ürünler için güncellemeler sağlama yükümlülüğü için de geçerli değildir.",
+    "agb8Title": "8) Uygulanacak Hukuk",
+    "agb8Text": "Taraflar arasındaki tüm hukuki ilişkilerde, taşınır malların uluslararası satışına ilişkin yasalar hariç olmak üzere Federal Almanya Cumhuriyeti hukuku uygulanır.",
+    "agb9Title": "9) Yetkili Mahkeme",
+    "agb9Text": "Müşteri Federal Almanya Cumhuriyeti topraklarında ikametgahı bulunan tüccar, kamu hukuku tüzel kişisi veya kamu hukuku özel malvarlığı olarak hareket ediyorsa, bu sözleşmeden doğan tüm uyuşmazlıklar için münhasır yetkili mahkeme Satıcının işyeridir.",
+    "agb10Title": "10) Alternatif Uyuşmazlık Çözümü",
+    "agb10_1": "10.1 AB Komisyonu, şu bağlantıda erişilebilen bir çevrimiçi uyuşmazlık çözüm platformu sunmaktadır: https://ec.europa.eu/consumers/odr",
+    "agb10_2": "10.2 Satıcı, bir tüketici hakem heyeti önünde uyuşmazlık çözüm prosedürüne katılmamaktadır."
+  },
+  "kontaktPage": {
+    "tag": "İletişim",
+    "title": "Birlikte",
+    "titleHighlight": "yelken açalım",
+    "description": "E-ticaret mükemmelliği ve dijital strateji ortağınız. İlk fikirden küresel başarıya kadar yanınızdayız.",
+    "centralHeading": "Merkez Ofisimiz",
+    "addressLabel": "Adres",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-Posta",
+    "formTitle": "İletişim Formu",
+    "formIntro": "Formu doldurun, stratejistlerimizden biri 24 saat içinde sizinle iletişime geçecektir.",
+    "nameLabel": "Ad Soyad",
+    "namePlaceholder": "Ad Soyad",
+    "companyLabel": "Şirket",
+    "companyPlaceholder": "Şirket Adı",
+    "emailFieldLabel": "E-Posta Adresi",
+    "emailPlaceholder": "ornek{'@'}email.com",
+    "phoneFieldLabel": "Telefon Numarası",
+    "phonePlaceholder": "+90 123 456 78 90",
+    "interestLabel": "İlgi Alanı",
+    "interestPlaceholder": "Lütfen seçin...",
+    "interest1": "Shopify Geliştirme & Tasarım",
+    "interest2": "Fulfillment Çözümleri",
+    "interest3": "Amazon & Pazaryerleri",
+    "interest4": "E-Ticaret Stratejisi",
+    "messageLabel": "Mesajınız",
+    "messagePlaceholder": "Size nasıl yardımcı olabiliriz?",
+    "submitButton": "Talep Gönder",
+    "trustTitle": "Sertifikalı İş Ortağı"
+  },
+  "brands": {
+    "tag": "İKNA EDEN PRATİK DENEYİM",
+    "title": "Kendi başımıza başarılı: Markalarımız",
+    "description": "Sadece danışmanlık yapmıyoruz – örnek oluyoruz. Kendi başarılı markalarımızın işletmecileri olarak, e-ticaret işinin her yönünü birinci elden biliyoruz.",
+    "visitWebsite": "Web Sitesine",
+    "nordicSchiller": {
+      "description": "İskandinav tasarım maksimum işlevsellikle buluşuyor. Nordic Schiller, Amazon'da Avrupa genelinde tasarım severleri memnun eden yüksek kaliteli ev ve mutfak temel ürünleri için kendi markamızdır."
+    },
+    "smartfarben": {
+      "description": "Hırdavat sektöründe devrim. Smartfarben ile mükemmel performans ve akıllı uygulama ile etkileyen yenilikçi boyalar ve donanım çözümleri satıyoruz."
+    }
+  },
+  "brandsPage": {
+    "hero": {
+      "tag": "KENDİ MARKALARIMIZ & PORTFÖY",
+      "title": "Kendi başarı hikayelerimizden pratik uzmanlık",
+      "description": "Sadece danışmanlık yapmıyoruz, uyguluyoruz. Marka sahipleri ve operatörler olarak pazarın nüanslarını birinci elden anlıyoruz. Kendi markalarımız stratejilerimizin etkinliğinin kanıtıdır."
+    },
+    "nordicSchiller": {
+      "category": "PREMIUM EV & MUTFAK",
+      "slogan": "Eviniz İçin Uyum Tasarımı",
+      "description": "Nordic Schiller, İskandinav tasarım felsefesinden ilham alan, minimalist ve zamansız ürünlerle yaşam alanlarını zenginleştiren bir yaşam tarzı markasıdır. Ürün yelpazesi cam eşyalar ve tekstillerden dekoratif öğelere ve fonksiyonel ev ürünlerine kadar uzanır. Nordic Schiller'in marka kimliği, sadelik, kalite ve doğallık değerlerine dayanır. Amaç, yaşam alanlarına hem estetik huzur hem de fonksiyonel değer katmaktır. Dayanıklı ve sürdürülebilir ürünlerle Nordic Schiller, modern yaşam alanları için sıcak, uyumlu ve rahatlatıcı bir atmosfer yaratır. Markanın görsel ve içerik yönelimi, İskandinav yaşam tarzının sakinliği ve doğaya güçlü bağlılıkla karakterizedir. Nordic Schiller kendini sadece bir ev markası olarak değil, günlük hayatı yavaşlatan ve ilham veren bir deneyim olarak görür. \"Eviniz İçin Uyum Tasarımı\" sloganı bu vizyonu özetler: yaşam alanlarında bilinçli olarak uyum ve denge yaratmak. Nordic Schiller, HafenX tarafından Avrupa pazarı için geliştirilen ve operasyonel olarak yönetilen bir yaşam tarzı markasıdır.",
+      "feature1": "Amazon & Shopify'da patlayıcı büyüme",
+      "feature2": "Pazarda önde gelen müşteri memnuniyeti",
+      "box1Title": "Minimalizm",
+      "box1Desc": "Tasarım ve işlevde netlik.",
+      "box2Title": "HafenX Yönetimi",
+      "box2Desc": "%100 dahili kontrol.",
+      "button": "Markayı Keşfet",
+      "hero": {
+        "tag": "PREMIUM MARKA VAKA ÇALIŞMASI",
+        "title": "Nordic Schiller",
+        "subtitle": "Zarafet Verimlilikle Buluşuyor",
+        "description": "HafenX'in stratejik lojistik ve Shopify optimizasyonu ile yaşam tarzı markası Nordic Schiller'i kategori liderine nasıl ölçeklendirdiği.",
+        "shopifyButton": "Web Sitesini Ziyaret Et",
+        "amazonButton": "Web Sitesini Ziyaret Et"
+      },
+      "stores": {
+        "title": "Mağazalarımız",
+        "description": "Resmi satış kanallarımızda Nordic Schiller'i keşfedin",
+        "visit": "Web Sitesini Ziyaret Et",
+        "shopify": {
+          "title": "Shopify Mağazası",
+          "description": "İskandinav tasarımı ile yüksek kaliteli Ev & Mutfak ürünleri için resmi Shopify mağazamızı ziyaret edin."
+        },
+        "amazon": {
+          "title": "Amazon Marka Mağazası",
+          "description": "Prime kargo ve özel tekliflerle Amazon'daki tam ürün yelpazemizi keşfedin."
+        }
+      },
+      "metrics": {
+        "revenue": "YILLIK CIRO BÜYÜMESİ",
+        "rating": "MÜŞTERİ DEĞERLENDİRMESİ",
+        "markets": "AVRUPA'DAKİ PAZARLAR",
+        "costs": "LOJİSTİK MALİYETLERİ"
+      },
+      "philosophie": {
+        "tag": "FELSEFE",
+        "title": "İskandinav Minimalizmi & Yaşam Tarzı",
+        "paragraph1": "Nordic Schiller, minimalist İskandinav tasarımını herkes için erişilebilir kılma vizyonuyla yola çıkar. Marka, huzur, işlevsellik ve Kuzey'in zamansız estetiğini somutlaştırır.",
+        "paragraph2": "HafenX bütünsel yönetimi devraldı. Fiziksel fulfillment mükemmelliği ve dijital satış optimizasyonunun birleşimiyle operasyonel darboğazları rekabet avantajlarına dönüştürüyoruz.",
+        "cta": "MARKAYI KEŞFET"
+      },
+      "sortiment": {
+        "tag": "ÜRÜN YELPAZESİ",
+        "title": "Her oda için küratörlü tasarım.",
+        "subtitle": "İNCE CAMDAN SICAKLIK VEREN TEKSTİLLERE - NORDIC SCHILLER FORM VE FONKSİYON ARASINDA SİNERJİ YARATIR.",
+        "glasware": {
+          "title": "Cam Eşyalar",
+          "description": "Her kıvrımda hassasiyet. Günlük keyif için ağızdan üfleme zarafet."
+        },
+        "textiles": {
+          "title": "Tekstiller",
+          "description": "Sıcaklık ve konfor hissi veren seçilmiş malzemeler."
+        },
+        "decor": {
+          "title": "Dekor",
+          "description": "Aşırıya kaçmadan vurgu yapmak. Her oda için minimalist zarafet."
+        }
+      },
+      "story": {
+        "title1": "Niş Oyuncudan",
+        "title2": "Yaşam Tarzı İkonuna",
+        "paragraph1": "Nordic Schiller, minimalist İskandinav tasarımını herkes için erişilebilir kılma vizyonuyla yola çıktı. Ancak hızlı büyüme operasyonel karmaşıklık getirdi: Aşırı yüklenmiş lojistik zincirleri ve kullanılmayan teknik altyapı potansiyeli engelledi.",
+        "paragraph2": "HafenX bütünsel yönetimi devraldı. Fiziksel fulfillment mükemmelliği ve dijital satış optimizasyonunun birleşimiyle operasyonel darboğazları rekabet avantajlarına dönüştürdük.",
+        "quote": "HafenX sadece bir hizmet sağlayıcı değil, tasarım ve markamıza tamamen odaklanmamıza izin veren operasyonel omurgadır.",
+        "quoteAuthor": "NORDIC SCHILLER YÖNETİMİ"
+      },
+      "implementation": {
+        "title": "Stratejik Uygulama",
+        "subtitle": "Sürdürülebilir E-Ticaret büyümesi için bütünsel bir yaklaşım."
+      },
+      "services": {
+        "fulfillment": {
+          "number": "01",
+          "title": "HafenX Fulfillment",
+          "description": "PAN-EU Fulfillment ağının uygulanması. DE ve UK'deki hub'larımız sayesinde teslimat süreleri 48 saatin altına indirildi ve nakliye maliyetleri önemli ölçüde düşürüldü."
+        },
+        "shopify": {
+          "number": "02",
+          "title": "Shopify Optimizasyonu",
+          "description": "UX denetimi ve Dönüşüm Oranı Optimizasyonu. PIM/ERP entegrasyonu ile PlentyOne üzerinden otomatik stok mutabakatı, stokta kalmama durumlarını önlemek için."
+        },
+        "amazon": {
+          "number": "03",
+          "title": "Amazon PPC Mükemmelliği",
+          "description": "ROAS'ı maksimize etmek için AI destekli reklam kampanyaları. Veri odaklı teklif stratejileriyle 'Nordic Living' kategorisinde hedefli pazar payı kazanımı."
+        }
+      },
+      "excellence": {
+        "title": "Operasyonel mükemmellik *yaratıcı vizyon* ile buluşuyor.",
+        "description": "Nordic Schiller markası HafenX tarafından geliştirildi ve bugün operasyonel olarak tam kapsamlı yönetiliyor. Bu derin entegrasyon, tasarım kararlarının doğrudan lojistik ve satış verileriyle eşleştirilmesine olanak tanır."
+      },
+      "cta": {
+        "title": "Markanız için benzer başarılar elde edin",
+        "description": "HafenX'in markanızı hangi bir sonraki seviyeye çıkarabileceğini birlikte inceleyelim. Potansiyelinizi ücretsiz analiz ediyoruz.",
+        "button1": "STRATEJİ GÖRÜŞMESİ AYARLA",
+        "button2": "WEB SİTESİNİ ZİYARET ET"
+      }
+    },
+    "smartfarben": {
+      "category": "SANAT, EL İŞİ & HOBİ",
+      "slogan": "Hayal Gücünüzü Renklendirin!",
+      "description": "Smartfarben, smartfarben.de üzerinden aktif olan, geniş bir ürün yelpazesiyle çocukları, genç sanatçıları, hobi tutkunlarını ve öğretmenleri ilhamlandıran sanat ve hobi alanında yaratıcı bir markadır. Marka, Rich Hobby ve Funny Kidy gibi farklı üreticilerin ürünlerini tek bir çatı altında birleştirerek müşterilerine hem çeşitlilik hem de kalite sunar. Smartfarben, sanatı ve yaratıcı çalışmayı bir istisna olarak değil, günlük hayatın doğal ve neşeli bir parçası olarak görür. Smartfarben'in marka kimliği, renkli, samimi, topluluk odaklı ve yaratıcı bir tutumu yansıtır. Eğitim ve yaratıcılığa verilen yüksek değer, görsel kimlikte tutarlı bir şekilde kendini gösterir ve toplulukla duygusal bir bağ kurulmasını sağlar. \"Hayal Gücünüzü Renklendirin!\" sloganı markanın misyonunu özetler: hayal gücünü ilhamlandırmak, yaratıcılığı teşvik etmek ve ilham verici bir topluluk yaratmak. Smartfarben, HafenX yapısı içinde konumlandırılmış sanat ve hobi odaklı çok markalı bir e-ticaret platformudur.",
+      "feature1": "Karmaşık lojistik engellerin çözümü",
+      "feature2": "Optimize edilmiş fulfillment süreçleri",
+      "box1Title": "Çok Markalı Platform",
+      "box1Desc": "Rich Hobby, Funny Kidy ve daha fazlası.",
+      "box2Title": "Lojistikte Ustalık",
+      "box2Desc": "Tecrübeli tehlikeli madde ve özel lojistik.",
+      "button": "Web Sitesini Ziyaret Et",
+      "hero": {
+        "title": "Smartfarben",
+        "tag": "HafenX x Smartfarben",
+        "headline1": "Hayal Gücünüzü",
+        "headline2": "Renklendirin!",
+        "description": "Yaratıcı hobiden profesyonel sanata: Smartfarben, HafenX çatısı altında eğitim ve sanat için canlı bir topluluk nasıl yarattı.",
+        "richHobby": "Rich Hobby",
+        "richHobbySub": "PREMIUM SANAT MALZEMELERİ",
+        "funnyKidy": "Funny Kidy",
+        "funnyKidySub": "YARATICI EĞİTİM",
+        "cta": "Markayı keşfet",
+        "communityMetric": "Topluluk +10K",
+        "overlay": "Eğitim ve sanat yoluyla duygusal bağ."
+      },
+      "challenge": {
+        "tag": "ZORLUK",
+        "title": "Yaratıcılık karmaşık lojistikle buluştuğunda.",
+        "intro": "Boyalar, vernikler ve sanat malzemeleri için e-ticaret standart lojistikten fazlasını gerektirir: güvenlik, hassasiyet ve çok markalı yönetim kusursuz birlikte çalışmalı.",
+        "gefahrgut": { "title": "Tehlikeli Madde Gereksinimleri", "description": "ADR'ye uygun tehlikeli maddelerin depolanması ve gönderimi. Boyalar ve verniklerin güvenli taşınması için sertifikalı süreçler." },
+        "gebinde": { "title": "Hassas Gebinde", "description": "Ağır birimlerin sızdırmaz gönderimi. Hassas sanat malzemeleri için optimize paketleme." },
+        "multibrand": { "title": "Çok Markalı Yönetim", "description": "Tüm kanallarda Rich Hobby ve Funny Kidy'nin gerçek zamanlı yönetimi. Birleşik veri tabanı, merkezi envanter yönetimi." },
+        "skalierbarkeit": { "title": "Ölçeklenebilirlik", "description": "Ani talep zirvelerini fulfillment darboğazları olmadan yönetmek. Esnek depo ve kapasite yönetimi." }
+      },
+      "infrastruktur": {
+        "tag": "HAFENX ALTYAPISI",
+        "title": "Smartfarben için özel ekosistem.",
+        "intro": "HafenX, Smartfarben'in büyüdüğü lojistik temeli sağlar: sertifikalı kimyasal fulfillment'dan kesintisiz çok kanallı entegrasyona.",
+        "block1": { "number": "01", "title": "Uzmanlaşmış Kimyasal Fulfillment", "description": "Sertifikalı tehlikeli madde WMS, ADR uyumlu süreçler ve güvenli depolama. Kalite ve uyumluluktan ödün vermeden boyalar, vernikler ve kimyasal ürünlerin gönderimi." },
+        "block2": { "number": "02", "title": "PlentyOne ile Çok Kanallı Senkronizasyon", "description": "Amazon, eBay ve çevrimiçi mağazanın merkezi yönetimi. Gerçek zamanlı stok senkronizasyonu, otomatik sipariş işleme ve birleşik veri tabanı." }
+      },
+      "ergebnisse": {
+        "tag": "SONUÇLAR",
+        "title": "Renk ve sistemle büyüme.",
+        "revenue": "CIRO ARTIŞI",
+        "costs": "LOJİSTİK MALİYETLERİ",
+        "reliability": "TESLİMAT GÜVENİLİRLİĞİ",
+        "cycle": "FULFILLMENT DÖNGÜSÜ",
+        "richHobbyDesc": "Profesyonel kalite ve tutkulu sanatçıların odağı.",
+        "funnyKidyDesc": "Çocuklar için pedagojik yaklaşımlar ve oyuncul yaratıcılık.",
+        "yourBrand": "MARKANIZ BURADA",
+        "communityDesc": "Düzenli atölyeler ve paylaşım formatları.",
+        "quote": "HafenX sadece lojistik sorunlarımızı çözmedi, büyümemize ayak uydurabilecek bir sistem yarattı. Tehlikeli maddeler ve ağır gönderilerle ilgili uzmanlık paha biçilmez.",
+        "quoteRole": "Çok Markalı E-Ticaret Direktörü",
+        "quoteAuthor": "Smartfarben Kurucusu"
+      },
+      "metrics": {
+        "revenue": "YILLIK CIRO BÜYÜMESİ",
+        "rating": "MÜŞTERİ DEĞERLENDİRMESİ",
+        "markets": "AVRUPA'DAKİ PAZARLAR",
+        "costs": "LOJİSTİK MALİYETLERİ"
+      },
+      "story": {
+        "title1": "Zorluktan",
+        "title2": "Çözüme",
+        "paragraph1": "Smartfarben, yüksek kaliteli sanat malzemelerini sanatçılar ve hobi severler için erişilebilir kılma vizyonuyla yola çıktı. Ancak segment benzersiz zorluklar getirdi: tehlikeli madde işleme, ağır gönderiler, karmaşık iade süreçleri ve özel depolama gereksinimleri.",
+        "paragraph2": "HafenX her zorluk için özel çözümler geliştirdi. Uzmanlaşmış tehlikeli madde işleme, optimize edilmiş paketleme çözümleri ve akıllı iade önleme yoluyla, operasyonel karmaşıklık olmadan büyümeyi mümkün kılan ölçeklenebilir bir sistem oluşturduk.",
+        "quote": "HafenX sadece lojistik sorunlarımızı çözmedi, büyümemize ayak uydurabilecek bir sistem yarattı. Tehlikeli maddeler ve ağır gönderilerle ilgili uzmanlık paha biçilmez."
+      },
+      "implementation": {
+        "title": "Stratejik Uygulama",
+        "subtitle": "Karmaşık lojistik zorluklar için özel çözümler."
+      },
+      "services": {
+        "hazmat": {
+          "title": "Tehlikeli Madde İşleme",
+          "description": "ADR düzenlemelerine göre tehlikeli maddelerin profesyonel işlenmesi ve gönderilmesi. Boyalar, vernikler ve kimyasal ürünlerin güvenli taşınması için sertifikalı süreçler."
+        },
+        "fulfillment": {
+          "title": "Özelleştirilmiş Fulfillment",
+          "description": "Ağır ve hassas sanat malzemeleri için optimize edilmiş paketleme çözümleri. Sıcaklık ve nem için özel gereksinimlerle verimli depolama."
+        },
+        "returns": {
+          "title": "İade Önleme",
+          "description": "Ağır gönderiler için iadeleri minimize etmek üzere akıllı süreçler. Önleyici önlemler ve optimize edilmiş paketleme iadeleri %40'tan fazla azaltır."
+        }
+      },
+      "stores": {
+        "title": "Mağazamız",
+        "description": "Resmi Shopify mağazamızda Smartfarben'i keşfedin",
+        "visit": "Mağazayı Ziyaret Et",
+        "shopify": {
+          "title": "Shopify Mağazası",
+          "description": "Sanatçılar ve hobi severler için yüksek kaliteli sanat malzemeleri, boyalar, markerlar ve aksesuarlar için resmi Shopify mağazamızı ziyaret edin."
+        }
+      },
+      "cta": {
+        "title": "Markanız, uzmanlığımız.",
+        "description": "E-ticaretinizin lojistik zorluklarını birlikte aşıyoruz – tehlikeli maddelerden çok markalı yapıya. Konuşalım.",
+        "button1": "Şimdi talepte bulun →",
+        "button2": "Hizmetlere bak"
+      }
+    },
+    "treat": {
+      "tag": "SÖZÜMÜZ",
+      "title": "Markanızı kendi markamız gibi ele alıyoruz.",
+      "paragraph1": "HafenX ile işbirliğinde çift perspektifimizden yararlanırsınız: Hem deneyimli hizmet sağlayıcılar hem de tutkulu marka sahipleri olarak.",
+      "paragraph2": "Portföyünüz için verdiğimiz her stratejik karar, Nordic Schiller veya Smartfarben'de mükemmelleştirdiğimiz yöntemlere dayanır. Derinlemesine analizler ve operasyonel mükemmellik bizim için bir vaat değil, yaşanan günlük hayattır.",
+      "benefit1": {
+        "title": "Derin Analizler",
+        "description": "Maksimum ROI için stratejik veri kullanımı."
+      },
+      "benefit2": {
+        "title": "Operasyonel Derinlik",
+        "description": "Tedarik zincirinin tam kontrolü."
+      },
+      "benefit3": {
+        "title": "Aynı Özen",
+        "description": "Başarınız bizim kişisel misyonumuzdur."
+      },
+      "benefit4": {
+        "title": "Ölçeklenebilirlik",
+        "description": "Operasyonel acı olmadan büyüme."
+      }
+    },
+    "cta": {
+      "title": "Başarı hikayesinin bir parçası olmak ister misiniz?",
+      "description": "Markanızı aynı tutkuyla nasıl ölçeklendirebileceğimizi konuşalım.",
+      "button": "Strateji Görüşmesi Ayarla"
+    }
+  },
+  "kabilitaeten": {
+    "hero": {
+      "tag": "KABİLİYETLERİMİZ",
+      "title1": "Avrupa Ticaretini Uçtan Uca Yöneten",
+      "title2": "Operasyon Kabiliyeti.",
+      "title": "Avrupa Ticaretini Uçtan Uca Yöneten Operasyon Kabiliyeti",
+      "description": "HafenX, yalnızca yol gösteren bir danışman değil; Avrupa pazarında satış, operasyon ve ölçekleme süreçlerini fiilen yöneten Almanya merkezli bir ticaret organizasyonudur.",
+      "subtitle": "Bu sayfada ne vaat ettiğimizi değil, neleri gerçekten yapabildiğimizi bulacaksınız."
+    },
+    "marketplace": {
+      "tag": "TİCARİ OPERASYON",
+      "title": "Avrupa Pazaryeri Operasyonları",
+      "description": "Amazon, OTTO, Kaufland, eBay, bol.com, eMAG ve METRO.de gibi Avrupa'nın önde gelen pazaryerlerinde satış kanallarını yalnızca kurmaz, aktif olarak işletiriz.",
+      "subtitle": "Her pazaryerinin kendine özgü regülasyonları, içerik standartları, reklam mekanikleri ve müşteri beklentileri vardır. HafenX, bu farklılıkları tek tek yönetebilecek operasyonel disipline ve deneyime sahiptir.",
+      "areas": {
+        "title": "Üstlendiğimiz operasyonel alanlar:",
+        "item1": "Pazaryeri hesap açılışı ve kanal kurgusu",
+        "item2": "Ürün verisi, içerik ve görsel standardizasyonu",
+        "item3": "Platforma özel fiyatlama ve kampanya yönetimi",
+        "item4": "Reklam, görünürlük ve performans optimizasyonu",
+        "item5": "Müşteri iletişimi, iade ve satış sonrası süreçler"
+      },
+      "conclusion": "Avrupa'da çok kanallı pazaryeri yönetimi bir entegrasyon değil, tam zamanlı bir operasyondur. Bu operasyonu HafenX üstlenir.",
+      "card1Title": "Pazaryeri Hakimiyeti",
+      "card2Title": "Uluslararası Vergi ve KDV Uyumluluğu",
+      "card2Desc": "Pan-Avrupa VAT compliance ve vergi optimizasyonu süreçlerini yönetiyoruz.",
+      "card3Title": "Algoritmik SEO & Lokalizasyon",
+      "card3Desc": "Platforma özel algoritma optimizasyonu ve çok dilli içerik yönetimi."
+    },
+    "erp": {
+      "tag": "TEKNİK ÜSTÜNLÜK",
+      "title": "ERP & Entegrasyon Yetkinliği",
+      "badge": "(Resmi PlentyOne Certified Partner)",
+      "description": "ERP, Avrupa ticaretinin omurgasıdır. HafenX, yıllar içinde edindiği saha tecrübesiyle ERP sistemlerini yalnızca kurmaz, işleyen bir yapıya dönüştürür.",
+      "subtitle": "Resmi PlentyOne Certified Partner olarak; pazaryeri entegrasyonları, B2B platformları ve çok kanallı satış altyapılarını uçtan uca planlar ve yönetiriz.",
+      "scope": {
+        "title": "Kapsamımız:",
+        "item1": "PlentyOne ERP kurulum ve yapılandırması",
+        "item2": "Çoklu pazaryeri entegrasyonu",
+        "item3": "Stok, sipariş, fiyat ve veri akışı yönetimi",
+        "item4": "B2C ve B2B altyapı kurguları",
+        "item5": "Türkçe, Almanca ve İngilizce teknik destek"
+      },
+      "conclusion": "ERP'yi bilmeyen yapı Avrupa'da ölçeklenemez. Biz bu ölçekleme katmanını kurarız.",
+      "card1Title": "Resmi PlentyOne Certified Partner",
+      "card2Title": "Merkezi Stok Yönetimi",
+      "card2Desc": "Tüm kanallarda gerçek zamanlı stok senkronizasyonu ve otomatik sipariş yönetimi.",
+      "card3Title": "Otomatik Veri Analizi",
+      "card3Desc": "AI destekli raporlama ve performans optimizasyonu için veri akışı yönetimi."
+    },
+    "fulfillment": {
+      "tag": "FİZİKSEL ALTYAPI",
+      "title": "Pan-Avrupa Fulfillment & Lojistik Kabiliyeti",
+      "description": "E-ticaret, lojistik olmadan sürdürülemez. HafenX, lojistiği dışarıdan yöneten bir yapı değil; lojistiğin içinde yer alan bir operatördür.",
+      "subtitle": "Almanya merkezli depo altyapımız ve Pan-Avrupa lojistik ağımız ile depolama, paketleme, sevkiyat ve iade süreçlerini uçtan uca yönetiriz.",
+      "infrastructure": {
+        "title": "Fulfillment altyapımız:",
+        "item1": "MYSYS yazılımı ile entegre depo yönetimi",
+        "item2": "Almanya, Romanya ve İngiltere operasyonları",
+        "item3": "DHL ile yıllık 1 milyon+ gönderim kapasiteli anlaşmalar",
+        "item4": "Platforma özel paketleme ve etiketleme",
+        "item5": "İade ve satış sonrası süreç yönetimi"
+      },
+      "conclusion": "Lojistik kontrol altında değilse, büyüme ölçeklenebilir değildir.",
+      "hub1Tag": "ANA HUB: ALMANYA",
+      "hub1Title": "MERKEZİ DAĞITIM (DE)",
+      "hub1Desc": "Almanya merkezli ana depo operasyonu ve Pan-Avrupa dağıtım ağı.",
+      "hub2Tag": "DOĞU HUB: ROMANYA",
+      "hub2Title": "DOĞU AVRUPA OPERASYON (RO)",
+      "hub2Desc": "Romanya merkezli doğu Avrupa operasyonu ve bölgesel dağıtım.",
+      "hub3Tag": "UK GATEWAY",
+      "hub3Title": "POST-BREXIT UK (LONDON)",
+      "hub3Desc": "İngiltere pazarı için özel operasyon ve gümrük süreçleri.",
+      "mysysLink": "MYSYS ENTEGRE SİSTEM"
+    },
+    "multichannel": {
+      "tag": "SATIŞ STRATEJİSİ",
+      "title": "Çok Kanallı Satış & Marka Ölçekleme",
+      "description": "Markaları tek bir platforma bağımlı bırakmayız. Pazaryerleri, markalı web siteleri ve B2B kanallar arasında denge kurulmuş bir satış mimarisi oluştururuz.",
+      "channels": {
+        "title": "Yönettiğimiz satış kanalları:",
+        "item1": "Amazon EU & UK",
+        "item2": "Avrupa pazaryerleri",
+        "item3": "Shopify tabanlı markalı B2C siteler",
+        "item4": "B2B satış platformları"
+      },
+      "conclusion": "Kanal çeşitliliği, yalnızca satış hacmini değil; risk yönetimini ve sürdürülebilir büyümeyi de sağlar."
+    },
+    "shopify": {
+      "title": "Shopify Tabanlı E-Ticaret Altyapıları",
+      "badge": "(Resmi Shopify Partneri)",
+      "description": "Resmi Shopify Partneri olarak, satışa hazır, ölçeklenebilir ve ERP entegre e-ticaret altyapıları kurarız.",
+      "subtitle": "Kurulan mağazalar yalnızca görsel olarak değil; lojistik, stok ve operasyon tarafında da Avrupa pazarına uygun şekilde yapılandırılır.",
+      "focus": {
+        "title": "Odaklandığımız alanlar:",
+        "item1": "Kategori bazlı e-ticaret kurguları",
+        "item2": "Yüksek marj odaklı yapılandırmalar",
+        "item3": "ERP ve lojistik entegrasyonu",
+        "item4": "Çok dilli ve çok para birimli altyapılar"
+      }
+    },
+    "b2b": {
+      "title": "B2B Ticaret & Toptan Satış Altyapıları",
+      "description": "Avrupa pazarında B2B satış, ayrı bir uzmanlık gerektirir. HafenX, üreticiler ve distribütörler için özel B2B ticaret altyapıları kurar ve yönetir.",
+      "solutions": {
+        "title": "B2B çözümlerimiz:",
+        "item1": "Kategoriye özel B2B web siteleri",
+        "item2": "Toptan fiyatlama ve müşteri segmentasyonu",
+        "item3": "Sipariş, depolama ve sevkiyat organizasyonu",
+        "item4": "ERP ve lojistik entegrasyonu"
+      },
+      "conclusion": "B2B tarafında hız, şeffaflık ve operasyonel netlik esastır. Bu yapıyı baştan sona kurgularız."
+    },
+    "ai": {
+      "title": "Yapay Zeka Destekli Fiyatlandırma & Optimizasyon",
+      "description": "Çoklu platformlarda binlerce ürünün manuel yönetimi mümkün değildir. HafenX, yapay zeka destekli sistemlerle fiyatlandırma ve kârlılık optimizasyonu uygular.",
+      "advantages": {
+        "title": "Sağladığımız avantajlar:",
+        "item1": "Rakip analizine dayalı otomatik fiyatlandırma",
+        "item2": "Platform bazlı fiyat stratejileri",
+        "item3": "Kâr marjı ve performans optimizasyonu"
+      },
+      "conclusion": "Fiyatı manuel yöneten yapı ölçeklenemez. Biz sistemi kurarız."
+    },
+    "dropshipping": {
+      "title": "Dropshipping & Stoksuz Satış Modelleri",
+      "description": "HafenX envanterindeki ürünleri, kendi platform ve sitelerinizde stok tutmadan satışa sunabilirsiniz.",
+      "subtitle": "Almanya içinden sıfır sermaye ile satış imkânı sunan bu modelde; ürün, stok ve lojistik operasyonu HafenX tarafından yönetilir."
+    },
+    "closing": {
+      "manifestoTag": "OPERASYONEL MANİFESTO",
+      "title": "Bu Bir Hizmet Listesi Değil",
+      "description": "HafenX, kapasitesini herkese açmaz. Operasyonel kabiliyetlerini; doğru ürünlere, doğru markalara ve uzun vadeli iş ortaklıklarına ayırır.",
+      "subtitle": "Bu yapı, kısa vadeli projeler için değil; sürdürülebilir ve ölçeklenebilir Avrupa ticareti için tasarlanmıştır.",
+      "cta": "Birlikte nasıl çalıştığımızı görmek için: → İş Birliği Modelimiz"
+    },
+    "ctaBanner": {
+      "title": "Birlikte nasıl çalıştığımızı görmek ister misiniz?",
+      "description": "Ticari organizasyon yapımızı ve iş birliği modelimizi inceleyin.",
+      "button": "İşbirliği Modelimiz"
+    }
+  },
+  "werWirSind": {
+    "hero": {
+      "tag": "FELSEFE & YAPI",
+      "title": "Biz Kimiz–",
+      "titleHighlight": "Avrupa Ticaretindeki Konumumuz",
+      "paragraph1": "Avrupa ticareti derin bir dönüşüm geçiriyor. Dijital dönüşüm, küresel ağ oluşturma, düzenleyici çerçeveler, teknolojik sıçramalar ve hız ve şeffaflık beklentisi manzarayı şekillendiriyor.",
+      "paragraph2": "HafenX, güven, teknoloji ve fiziksel mükemmelliğin orkestrasyonu olarak ortaya çıktı. Ticareti sadece bir işlem olarak değil, süreçler, sorumluluklar ve fırsatlardan oluşan karmaşık bir sistem olarak anlıyoruz."
+    },
+    "organization": {
+      "tag": "ORGANİZASYON",
+      "title": "HafenX Nasıl Bir Organizasyondur?",
+      "description1": "HafenX, geleneksel ticari yetkinliği modern dijital altyapıyla birleştiren, Almanya merkezli bir ticaret ve operasyon organizasyonudur. Sadece bir hizmet ajansı değil, ticaret yapılarının yaratıcılarıyız.",
+      "description2": "'Ticaret' anlayışımız iki boyutu kapsar:",
+      "tradeInfrastructure": {
+        "title": "Ticaret Olarak Altyapı",
+        "description": "Mal trafiğini, hassas dijital ve fiziksel süreçlerden oluşan karmaşık bir ağ olarak görüyoruz. Her işlem, her taşıma, her depo hareketi optimize ettiğimiz ve ölçeklendirdiğimiz daha büyük bir sistemin parçasıdır."
+      },
+      "tradeResponsibility": {
+        "title": "Ticaret Olarak Sorumluluk",
+        "description": "Değişken piyasalarda ortaklarımızın malları için operasyonel sorumluluk alıyoruz. Uyumluluk, kalite güvencesi ve düzenleyici mükemmellik yan konular değil, kimliğimizin özüdür."
+      },
+      "keyTakeaway": "Aktif bir ortak olarak eşit şartlarda çalışıyoruz. Pasif gözlemciler değiliz, her iş ilişkisine kendi sermayemiz, derin sektör uzmanlığımız ve yorulmak bilmeyen uygulamalı zihniyetimizle katkıda bulunuyoruz."
+    },
+    "rationale": {
+      "tag": "VAROLUŞ GEREKÇEMİZ",
+      "title": "HafenX Neden Var?",
+      "description1": "HafenX, bir pazar boşluğuna yanıt olarak kuruldu: sınır ötesi ticarette stratejik danışmanlık ile operasyonel uygulama arasındaki bağlantı.",
+      "quote": "Uluslararası ticaret bazen sakin bir denize benzer, ancak yüzeyin altında bir gemiyi hızla rotasından çıkarabilecek karmaşık akıntılar vardır.",
+      "description2": "Misyonumuz, bu akıntıları yönetmek ve şirketlerin Avrupa pazarını yabancı bir bölge olarak değil, ev olarak görmelerine yardımcı olmaktır. Coğrafi sınırlara değil, girişimci potansiyele odaklanıyoruz."
+    },
+    "brandIdentity": {
+      "tag": "MARKA KİMLİĞİ",
+      "title": "HafenX İsminin Anlamı",
+      "hafen": {
+        "number": "01.",
+        "title": "Liman",
+        "description": "Bir liman istikrar, güvenlik ve ticaret için güvenli bir yerdir. Kıtaları birbirine bağlar, değişimi mümkün kılar ve açık denizin belirsizliklerinden koruma sağlar. İsmimizde 'Hafen', ortaklarımıza sağladığımız güvenilirlik ve temeli temsil eder."
+      },
+      "x": {
+        "number": "02.",
+        "title": "X",
+        "description": "'X', değişken, bilinmeyen, potansiyeli temsil eder. Teknoloji, inovasyon ve ölçeklendirmeyi simgeleyen çarpan faktördür. X, doğrusal büyümeyi üssel büyümeye dönüştürür."
+      },
+      "summary": "Birlikte felsefemizi oluştururlar: Size sabit bir limanın güvenliğini verirken, birlikte X'i – tam potansiyelinizi – Avrupa pazarında ortaya çıkarıyoruz. Siste bir deniz feneri gibi yönü gösteriyor ve güvenli bir geçiş sağlıyoruz."
+    },
+    "sustainability": {
+      "tag": "NASIL YARATIYORUZ",
+      "title": "Hız Üzerinde Sürdürülebilirlik",
+      "description": "Çeyrekler için değil, on yıllar için optimize ediyoruz. Odak noktamız hızlı kazançlar değil, uzun vadeli sürdürülebilirliktir. Ekolojik ve ekonomik sorumluluk el ele gider. Kalıcı ortaklıklara inanıyoruz."
+    },
+    "rightPartner": {
+      "tag": "DOĞRU ORTAK",
+      "title": "Kimler İçin Doğru Ortağız",
+      "description": "HafenX, ortaklarımızı seçerken seçicidir. Mükemmel ticareti sadece bir maliyet faktörü olarak değil, stratejik bir avantaj olarak gören şirketler arıyoruz. Radikal büyüme elde etmek için mevcut yapıları sorgulamaya istekli vizyonerler ve markalarla çalışıyoruz."
+    },
+    "cta": {
+      "title": "Bu Yolculukta Bize Katılın.",
+      "description": "Avrupa ticaretinin geleceğini birlikte şekillendirelim. Sizinle tanışmayı dört gözle bekliyoruz.",
+      "primaryButton": "Şimdi Görüşme Talep Et",
+      "secondaryButton": "Hizmetleri Keşfet"
+    }
+  }
+}
+

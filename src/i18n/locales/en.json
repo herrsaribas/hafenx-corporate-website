@@ -1,0 +1,724 @@
+{
+  "nav": {
+    "home": "Home",
+    "leistungen": "Our Capabilities",
+    "ueberUns": "About Us",
+    "werWirSind": "Who We Are",
+    "marktplaetze": "Marketplaces",
+    "kontakt": "Contact",
+    "dienstleistungen": "Our Capabilities",
+    "dienstleistungenDesc": "Operational Capabilities",
+    "shopify": "Shopify & E-Commerce",
+    "shopifyDesc": "Store Development",
+    "logistik": "Logistics & Locations",
+    "logistikDesc": "European Network",
+    "alleMarktplaetze": "All Marketplaces",
+    "uebersicht": "Overview",
+    "amazon": "Amazon",
+    "amazonDesc": "FBA & PAN-EU Solutions",
+    "markalar": "Brands",
+    "alleMarkalar": "All Brands",
+    "markalarDesc": "Our Own Brands",
+    "nordicSchiller": "Nordic Schiller",
+    "smartfarben": "Smartfarben",
+    "caseStudy": "Case Study",
+    "gratisErstgespraech": "Free Initial Consultation",
+    "sprache": "Language"
+  },
+  "hero": {
+    "tag": "EUROPEAN COMMERCE EXCELLENCE",
+    "title": "HafenX stands for the right route, trust, and long-term growth in European trade.",
+    "subtitle": "With sustainable, structured, and regulatory up-to-date processes, we create stable trade and operations structures in Europe.",
+    "ctaPrimary": "SCHEDULE STRATEGY CONSULTATION NOW",
+    "ctaSecondary": "OUR EXPERTISE",
+    "feature1": "PAN-EU STRATEGY",
+    "feature2": "VAT COMPLIANCE",
+    "feature3": "MULTICHANNEL OPS",
+    "compliance": "GDPR COMPLIANT"
+  },
+  "stats": {
+    "marktplaetze": "Marketplaces",
+    "aktiveProdukte": "Active Products",
+    "bestellungen": "Orders",
+    "laender": "Countries"
+  },
+  "about": {
+    "title": "A Safe Harbor for Your",
+    "titleHighlight": "Global Success",
+    "description": "HafenX stands for stability and unlimited potential. In a complex e-commerce world, we safely navigate your company through European markets.",
+    "stabilitaet": "Stability",
+    "stabilitaetDesc": "Your foundation for sustainable growth in the EU.",
+    "innovation": "Innovation",
+    "innovationDesc": "Modern technology approach with AI support."
+  },
+  "services": {
+    "title": "Our Services",
+    "multiChannel": {
+      "title": "Multi-channel Sales",
+      "description": "Presence on Amazon EU & UK, Otto, Kaufland, eBay and more. We position your brand optimally."
+    },
+    "shopify": {
+      "title": "Shopify E-Commerce",
+      "description": "Highly profitable Shopify stores, specifically optimized for your brand and designed for strong sales."
+    },
+    "b2b": {
+      "title": "B2B Solutions",
+      "description": "Specialized B2B platforms for wholesale, including storage and shipping organization."
+    },
+    "marketing": {
+      "title": "Digital Marketing",
+      "description": "SEO, Google Ads and Social Media Content for maximum visibility of your products."
+    },
+    "ki": {
+      "title": "AI Price Optimization",
+      "description": "Automated price adjustments based on market analysis for thousands of products."
+    },
+    "fulfillment": {
+      "title": "Fulfillment Services",
+      "description": "Storage, packaging and returns management with over 1 million shipments capacity."
+    }
+  },
+  "ueberUnsPage": {
+    "tag": "ABOUT US",
+    "title": "Building a reliable structure for European trade",
+    "description": "HafenX is a Germany-based trading and operations organization with a clear focus on the European market. Our goal is to make the complex structures of international trade and e-commerce manageable, scalable, and sustainable for brands and manufacturers.",
+    "highlight": "We are not just an advisory guide, but an active business partner who stands at the center of implementation—from sales channels and digital infrastructures to logistics and day-to-day operational processes.",
+    "perspective": {
+      "title": "Our Perspective",
+      "quote": "\"With HafenX, every brand finds the right route and grows with confidence.\"",
+      "paragraph1": "European trade is a multi-layered structure that has been accelerated by digitalization but has also become more complex. From the outside, this market appears attractive – yet those who enter it require high discipline, the right infrastructure, and continuous decision-making capability.",
+      "paragraph2": "HafenX was born from this reality. Our aim is not merely to point brands in the right direction; we want to actually help them reach their goals through strong infrastructures, clear processes, and reliable partnerships.",
+      "paragraph3": "For us, trust is not rhetoric but operational responsibility. Growth is not unplanned expansion, but a sustainable strategy."
+    },
+    "visionMission": {
+      "sectionTitle": "Vision & Mission",
+      "vision": {
+        "title": "Vision",
+        "statement": "To become the most trustworthy harbor for international trade and e-commerce in Europe's digital age.",
+        "description": "We pursue the goal of building a structure that enables brands and start-ups to access cross-border markets seamlessly, quickly, and securely, and to actively shape the future of trade through digital transformation, automation, and integrated logistics solutions."
+      },
+      "mission": {
+        "title": "Mission",
+        "paragraph1": "HafenX's mission is to provide brands and manufacturers seeking to enter the European market with end-to-end integrated e-commerce and operations solutions – based on our own entrepreneurial trading experience.",
+        "paragraph2": "We do not limit ourselves to consulting.",
+        "paragraph3": "By actively managing sales channels, digital infrastructures, ERP systems, logistics processes, and day-to-day operations, we reduce risks for our partners and enable sustainable growth.",
+        "paragraph4": "For us, collaboration means more than service.",
+        "paragraph5": "Being an active trading and operations partner is our fundamental commitment."
+      }
+    },
+    "principles": {
+      "sectionTitle": "Our Principles",
+      "intro": "All decisions and operational processes at HafenX are based on the following fundamental principles:",
+      "items": [
+        { "title": "Customer Orientation", "description": "The satisfaction and needs of our customers are always at the center. Our goal is to create genuine added value and deliver an excellent experience." },
+        { "title": "Ethics & Integrity", "description": "We act according to the highest ethical standards and make no compromises on honesty and sincerity. Integrity is the foundation of all our processes." },
+        { "title": "Transparency", "description": "In our communication and processes, we pursue an open, clear, and responsible approach. We build relationships based on trust." },
+        { "title": "Valuing People", "description": "We treat our employees, business partners, and society with respect and promote the development and well-being of our teams." },
+        { "title": "Respect for Environment and Nature", "description": "In all our activities, we pay attention to environmental protection and the responsible, sustainable use of natural resources." },
+        { "title": "Innovation & Continuous Development", "description": "We constantly strive for improvement, foster openness to change, and invest specifically in innovation and sustainable growth." },
+        { "title": "Team Spirit", "description": "We are convinced that collaboration is the key to success. Together we pursue goals, grow together, and achieve success as a team." },
+        { "title": "Fairness & Equal Opportunity", "description": "We act fairly, reject any form of discrimination, and firmly embed equal opportunity in our corporate culture." },
+        { "title": "Excellence", "description": "We strive for the highest quality in products and services and create a sustainable competitive advantage through our attention to detail." },
+        { "title": "Social Responsibility", "description": "We are aware of our responsibility to society and the industry and measure success not only by economic results, but also by the value we create." }
+      ]
+    },
+    "founder": {
+      "sectionTitle": "Founder's Perspective",
+      "name": "Abdullah Yazıcı",
+      "role": "Founder & CEO, HafenX UG",
+      "paragraph1": "The starting point for founding HafenX was the real operational challenges that brands face in European trade. I wanted to build an organization that understands these challenges, takes responsibility, and stands at the center of operational processes.",
+      "paragraph2": "International trade and e-commerce appear attractive from the outside, but in practice require a high degree of discipline, a robust infrastructure, and the ability to make well-founded decisions continuously. HafenX emerged from exactly this reality.",
+      "paragraph3": "When building this structure, we tested every step directly in the operational environment. From ERP systems to marketplace operations to logistics and pricing, we have experienced all processes ourselves – not theoretically, but as an active part of daily operations.",
+      "paragraph4": "For me, HafenX is not an organization for short-term projects, but a trading structure that builds long-term partnerships, consciously manages risks, and enables sustainable growth in the European market.",
+      "paragraph5": "Today, HafenX stands for an organization based on real operational experience, clear principles, and a team that does not shy away from responsibility. Positioned for all those who know that trust, stability, and disciplined growth are no coincidence."
+    },
+    "stillerAbschluss": {
+      "title": "Quiet Conclusion",
+      "quote": "HafenX does not describe trade from a distance, but shapes and steers it from within."
+    }
+  },
+  "partners": {
+    "tag": "Our Marketplaces",
+    "title": "Global Presence, Local Expertise"
+  },
+  "testimonial": {
+    "quote": "Thanks to HafenX, we were able to successfully introduce our products throughout Europe as a Turkish manufacturer. The expertise and support were incomparable.",
+    "author": "M. Kemal Aydemir",
+    "role": "Managing Director"
+  },
+  "cta": {
+    "title": "Ready for the Next Step?",
+    "description": "Let's build your safe harbor in digital trade together. Contact us for a non-binding initial consultation.",
+    "button": "Schedule Consultation"
+  },
+  "footer": {
+    "description": "HafenX UG is your specialized partner for pan-European e-commerce. We combine tradition with cutting-edge technology.",
+    "services": "Services",
+    "marktplatzAnalyse": "Marketplace Analysis",
+    "shopifyDevelopment": "Shopify Development",
+    "logistikVersand": "Logistics & Shipping",
+    "kiStrategie": "AI Strategy",
+    "kontakt": "Contact",
+    "newsletter": "Newsletter",
+    "emailPlaceholder": "Email Address",
+    "copyright": "© 2024 HafenX UG. All rights reserved.",
+    "impressum": "Imprint",
+    "datenschutz": "Privacy Policy",
+    "agb": "Terms & Conditions",
+    "cookies": "Cookies"
+  },
+  "legal": {
+    "impressum": "Imprint",
+    "impressumTitle": "Legal Information (§ 5 TMG)",
+    "impressumCompanyHeading": "Company",
+    "impressumCompany": "HafenX UG (limited liability)\nWankelstr. 5\n71272 Renningen\nGermany",
+    "impressumContactHeading": "Contact",
+    "impressumContact": "Tel.: +49 7159 4591920\nEmail: sales{'@'}hafenx.com",
+    "impressumRegisterHeading": "Registration",
+    "impressumRegister": "Register Court: Amtsgericht Stuttgart\nRegistration number: HRB 794340\nVAT identification number: DE339105445",
+    "impressumResponsibleHeading": "Managing Director",
+    "impressumResponsible": "Abdullah Yazici",
+    "impressumDisputeHeading": "Dispute resolution",
+    "impressumDispute": "We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer arbitration board.",
+    "datenschutzTitle": "Privacy Policy",
+    "datenschutzIntro": "Below we inform you about the handling of your personal data when using our website.",
+    "ds1Title": "1) Introduction and contact details of the controller",
+    "ds2Title": "2) Data collection when visiting our website",
+    "ds3Title": "3) Hosting & Content Delivery Network",
+    "ds4Title": "4) Cookies",
+    "ds5Title": "5) Contact",
+    "ds6Title": "6) Web analytics services",
+    "ds7Title": "7) Retargeting / Remarketing and conversion tracking",
+    "ds8Title": "8) Page functionality",
+    "ds9Title": "9) Tools and other",
+    "ds10Title": "10) Rights of the data subject",
+    "ds11Title": "11) Duration of storage of personal data",
+    "agbTitle": "Terms and Conditions with Customer Information",
+    "agbToc": "Table of Contents",
+    "agb1Title": "1) Scope",
+    "agb1_1": "1.1 These General Terms and Conditions (\"GTC\") of HafenX UG (limited liability) (\"Seller\") apply to all contracts for the delivery of goods concluded by a consumer or entrepreneur (\"Customer\") with the Seller regarding the goods displayed in the Seller's online shop. The inclusion of the Customer's own terms is hereby objected to, unless otherwise agreed.",
+    "agb1_2": "1.2 A consumer within the meaning of these GTC is any natural person who concludes a legal transaction for purposes that can predominantly be attributed neither to their commercial nor their independent professional activity.",
+    "agb1_3": "1.3 An entrepreneur within the meaning of these GTC is a natural or legal person or a partnership with legal capacity that acts in the exercise of their commercial or independent professional activity when concluding a legal transaction.",
+    "agb2Title": "2) Conclusion of Contract",
+    "agb2_1": "2.1 The product descriptions in the Seller's online shop do not constitute binding offers on the part of the Seller but serve to submit a binding offer by the Customer.",
+    "agb2_2": "2.2 The Customer may submit the offer via the online order form integrated into the Seller's online shop. By clicking the button that concludes the order process after placing the selected goods in the virtual shopping cart and completing the electronic order process, the Customer submits a legally binding contractual offer for the goods in the shopping cart.",
+    "agb2_3": "2.3 The Seller may accept the Customer's offer within five days by sending the Customer a written order confirmation or order confirmation in text form (fax or e-mail), whereby the receipt of the order confirmation by the Customer is decisive, or by delivering the ordered goods to the Customer, whereby the receipt of the goods by the Customer is decisive, or by requesting payment from the Customer after submission of the order. If several of the above alternatives apply, the contract is concluded at the time when one of the above alternatives first occurs. The period for acceptance of the offer begins on the day after the Customer sends the offer and ends with the expiry of the fifth day following the sending of the offer. If the Seller does not accept the Customer's offer within the aforementioned period, this shall be deemed a rejection of the offer with the consequence that the Customer is no longer bound by their declaration of intent.",
+    "agb2_4": "2.4 When selecting a payment method offered by PayPal, payment processing is carried out by the payment service provider PayPal (Europe) S.à r.l. et Cie, S.C.A., 22-24 Boulevard Royal, L-2449 Luxembourg.",
+    "agb2_5": "2.5 When submitting an offer via the Seller's online order form, the contract text is stored by the Seller after the contract is concluded and sent to the Customer in text form (e.g. e-mail, fax or letter) after the Customer has sent their order. The Seller does not make the contract text accessible beyond this.",
+    "agb3Title": "3) Right of Withdrawal",
+    "agb3_1": "3.1 Consumers are generally entitled to a right of withdrawal.",
+    "agb3_2": "3.2 Further information on the right of withdrawal can be found in the Seller's withdrawal policy.",
+    "agb4Title": "4) Prices and Payment Terms",
+    "agb4_1": "4.1 Unless otherwise stated in the Seller's product description, the prices quoted are total prices including statutory VAT.",
+    "agb4_2": "4.2 The payment option(s) will be communicated to the Customer in the Seller's online shop.",
+    "agb4_3": "4.3 If advance payment by bank transfer has been agreed, payment is due immediately after conclusion of the contract, unless the parties have agreed a later due date.",
+    "agb5Title": "5) Delivery and Shipping Terms",
+    "agb5_1": "5.1 If the Seller offers to ship the goods, delivery shall be made within the Seller's stated delivery area to the delivery address specified by the Customer, unless otherwise agreed.",
+    "agb5_2": "5.2 If delivery of the goods fails for reasons for which the Customer is responsible, the Customer shall bear the reasonable costs incurred by the Seller as a result.",
+    "agb6Title": "6) Retention of Title",
+    "agb6Text": "If the Seller provides advance performance, he reserves title to the delivered goods until full payment of the purchase price owed.",
+    "agb7Title": "7) Warranty",
+    "agb7_1": "7.1 Unless otherwise provided in the following provisions, the statutory warranty provisions shall apply.",
+    "agb7_2": "7.2 If the Customer acts as an entrepreneur, the statutory provisions apply with the following modifications: The Seller has the choice of the type of subsequent performance. For new goods, the limitation period for defects is one year from delivery of the goods. For used goods, rights and claims due to defects are excluded. The limitation period does not begin again if a replacement delivery is made within the scope of the warranty.",
+    "agb7_3": "7.3 The above limitations of liability and shortening of periods do not apply to the Customer's claims for damages and reimbursement of expenses or if the Seller has fraudulently concealed the defect. They also do not apply to goods that have been used for a structure in accordance with their customary use and have caused its defectiveness. The limitations of liability and shortening of periods also do not apply to any existing obligation of the Seller to provide updates for digital products.",
+    "agb8Title": "8) Applicable Law",
+    "agb8Text": "The law of the Federal Republic of Germany shall apply to all legal relationships between the parties, excluding the laws on the international sale of movable goods.",
+    "agb9Title": "9) Place of Jurisdiction",
+    "agb9Text": "If the Customer acts as a merchant, legal entity under public law or special fund under public law with its seat in the territory of the Federal Republic of Germany, the exclusive place of jurisdiction for all disputes arising from this contract is the Seller's place of business.",
+    "agb10Title": "10) Alternative Dispute Resolution",
+    "agb10_1": "10.1 The EU Commission provides a platform for online dispute resolution, which can be accessed at: https://ec.europa.eu/consumers/odr",
+    "agb10_2": "10.2 The Seller does not participate in dispute resolution proceedings before a consumer arbitration board."
+  },
+  "kontaktPage": {
+    "tag": "Contact",
+    "title": "Let's set sail",
+    "titleHighlight": "together",
+    "description": "Your partner for e-commerce excellence and digital strategy. We support you from the first idea to global success.",
+    "centralHeading": "Our Headquarters",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "E-Mail",
+    "formTitle": "Contact Form",
+    "formIntro": "Fill out the form and one of our strategists will get back to you within 24 hours.",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "John Doe",
+    "companyLabel": "Company",
+    "companyPlaceholder": "Company Ltd.",
+    "emailFieldLabel": "Email Address",
+    "emailPlaceholder": "john{'@'}example.com",
+    "phoneFieldLabel": "Phone Number",
+    "phonePlaceholder": "+1 234 567890",
+    "interestLabel": "Area of Interest",
+    "interestPlaceholder": "Please select...",
+    "interest1": "Shopify Development & Design",
+    "interest2": "Fulfillment Solutions",
+    "interest3": "Amazon & Marketplaces",
+    "interest4": "E-Commerce Strategy",
+    "messageLabel": "Your Message",
+    "messagePlaceholder": "How can we help you?",
+    "submitButton": "Send Request",
+    "trustTitle": "Certified Partner of"
+  },
+  "brands": {
+    "tag": "PRACTICAL EXPERIENCE THAT CONVINCES",
+    "title": "Successful in-house: Our Brands",
+    "description": "We don't just advise – we lead by example. As operators of our own successful brands, we know every facet of the e-commerce business firsthand.",
+    "visitWebsite": "To Website",
+    "nordicSchiller": {
+      "description": "Scandinavian design meets maximum functionality. Nordic Schiller is our own brand for high-quality home & kitchen essentials that delight design lovers across Europe on Amazon."
+    },
+    "smartfarben": {
+      "description": "The revolution in the DIY segment. With Smartfarben, we sell innovative paints and hardware solutions that impress with excellent performance and smart application."
+    }
+  },
+  "brandsPage": {
+    "hero": {
+      "tag": "OWN BRANDS & PORTFOLIO",
+      "title": "Practical expertise through our own success stories",
+      "description": "We don't just advise, we implement. As brand owners and operators we understand market nuances first-hand. Our own brands are proof of the effectiveness of our strategies."
+    },
+    "nordicSchiller": {
+      "category": "PREMIUM HOME & KITCHEN",
+      "slogan": "Designing Harmony for Your Home",
+      "description": "Nordic Schiller is a lifestyle brand inspired by Scandinavian design philosophy that enhances living spaces with minimalist, timeless products. The range extends from glassware and textiles to decorative elements and functional household products. Nordic Schiller's brand identity is based on the values of simplicity, quality, and naturalness. The goal is to give living spaces both aesthetic tranquility and functional added value. With durable and sustainable products, Nordic Schiller creates a warm, harmonious, and relaxed atmosphere for modern living environments. The brand's visual and content orientation is characterized by the serenity of Scandinavian lifestyle and a strong connection to nature. Nordic Schiller sees itself not only as a home brand, but as an experience that slows down and inspires everyday life. The slogan \"Designing Harmony for Your Home\" summarizes this vision: consciously creating harmony and balance in living spaces. Nordic Schiller is a lifestyle brand developed and operationally managed by HafenX for the European market.",
+      "feature1": "Explosive growth on Amazon & Shopify",
+      "feature2": "Market-leading customer satisfaction",
+      "box1Title": "Minimalism",
+      "box1Desc": "Clarity in design & function.",
+      "box2Title": "HafenX Management",
+      "box2Desc": "100% in-house control.",
+      "button": "Discover Brand",
+      "hero": {
+        "tag": "PREMIUM BRAND CASE STUDY",
+        "title": "Nordic Schiller",
+        "subtitle": "Elegance Meets Efficiency",
+        "description": "How HafenX scaled the lifestyle brand Nordic Schiller to category winner through strategic logistics and Shopify optimization.",
+        "shopifyButton": "Visit Website",
+        "amazonButton": "Visit Website"
+      },
+      "stores": {
+        "title": "Our Stores",
+        "description": "Discover Nordic Schiller on our official sales channels",
+        "visit": "Visit Website",
+        "shopify": {
+          "title": "Shopify Store",
+          "description": "Visit our official Shopify store for high-quality Home & Kitchen products with Scandinavian design."
+        },
+        "amazon": {
+          "title": "Amazon Brand Store",
+          "description": "Discover our complete range on Amazon with Prime shipping and exclusive offers."
+        }
+      },
+      "metrics": {
+        "revenue": "REVENUE GROWTH YOY",
+        "rating": "CUSTOMER RATING",
+        "markets": "MARKETS IN EUROPE",
+        "costs": "LOGISTICS COSTS"
+      },
+      "philosophie": {
+        "tag": "THE PHILOSOPHY",
+        "title": "Scandinavian Minimalism & Lifestyle",
+        "paragraph1": "Nordic Schiller approaches with the vision of making minimalist Scandinavian design accessible to everyone. The brand embodies tranquility, functionality, and the timeless aesthetics of the Nordics.",
+        "paragraph2": "HafenX took over the holistic management. Through the combination of physical fulfillment excellence and digital sales optimization, we transform operational bottlenecks into competitive advantages.",
+        "cta": "DISCOVER BRAND"
+      },
+      "sortiment": {
+        "tag": "ASSORTMENT",
+        "title": "Curated Design for every room.",
+        "subtitle": "FROM FILIGREE GLASS TO TEXTILES THAT PROVIDE WARMTH - NORDIC SCHILLER CREATES SYNERGIES BETWEEN FORM AND FUNCTION.",
+        "glasware": {
+          "title": "Glassware",
+          "description": "Precision in every curve. Mouth-blown elegance for daily enjoyment."
+        },
+        "textiles": {
+          "title": "Textiles",
+          "description": "Selected materials that convey a feeling of warmth and comfort."
+        },
+        "decor": {
+          "title": "Decor",
+          "description": "Setting accents without overdoing it. Minimalist elegance for every room."
+        }
+      },
+      "story": {
+        "title1": "From Niche Player to",
+        "title2": "Lifestyle Icon",
+        "paragraph1": "Nordic Schiller started with the vision of making minimalist Scandinavian design accessible to everyone. But rapid growth brought operational complexity: Overwhelmed logistics chains and an unused technical base hindered potential.",
+        "paragraph2": "HafenX took over the holistic management. Through the combination of physical fulfillment excellence and digital sales optimization, we transformed operational bottlenecks into competitive advantages.",
+        "quote": "HafenX is not just a service provider, but the operational backbone that allowed us to focus purely on design and our brand.",
+        "quoteAuthor": "NORDIC SCHILLER MANAGEMENT"
+      },
+      "implementation": {
+        "title": "Strategic Implementation",
+        "subtitle": "A holistic approach for sustainable E-Commerce growth."
+      },
+      "services": {
+        "fulfillment": {
+          "number": "01",
+          "title": "HafenX Fulfillment",
+          "description": "Implementation of a PAN-EU Fulfillment network. Through our hubs in DE and UK, delivery times could be reduced to under 48h and shipping costs drastically lowered."
+        },
+        "shopify": {
+          "number": "02",
+          "title": "Shopify Optimization",
+          "description": "UX audit and Conversion Rate Optimization. PIM/ERP integration of automated inventory reconciliations via PlentyOne to avoid out-of-stock situations."
+        },
+        "amazon": {
+          "number": "03",
+          "title": "Amazon PPC Excellence",
+          "description": "AI-driven advertising campaigns to maximize ROAS. Targeted market share conquest in the 'Nordic Living' category through data-driven bidding strategies."
+        }
+      },
+      "excellence": {
+        "title": "Operational excellence meets *creative vision*.",
+        "description": "The Nordic Schiller brand was developed by HafenX and is now fully operationally managed. This deep integration allows design decisions to be directly coupled with logistics and sales data."
+      },
+      "cta": {
+        "title": "Achieve similar successes for your brand",
+        "description": "Let us together examine what next level HafenX can take your brand to. We analyze your potential free of charge.",
+        "button1": "BOOK STRATEGY CALL",
+        "button2": "VISIT WEBSITE"
+      }
+    },
+    "smartfarben": {
+      "category": "ARTS, CRAFTS & HOBBY",
+      "slogan": "Color Your Imagination!",
+      "description": "Smartfarben is a creative brand in the art and hobby sector, active via smartfarben.de, inspiring children, young artists, hobby enthusiasts, and teachers with a wide product range.",
+      "box1Title": "Creative Variety",
+      "box1Desc": "From art supplies to hobby – a range for artists, children, and teachers.",
+      "box2Title": "Multi-Brand Excellence",
+      "box2Desc": "Rich Hobby and Funny Kidy under one roof – centrally managed, present everywhere.",
+      "button": "Discover Brand",
+      "hero": {
+        "title": "Smartfarben",
+        "tag": "HafenX x Smartfarben",
+        "headline1": "Color Your",
+        "headline2": "Imagination!",
+        "description": "From creative hobby to professional art: How Smartfarben under the roof of HafenX has created a vibrant community for education and art.",
+        "richHobby": "Rich Hobby",
+        "richHobbySub": "PREMIUM ART SUPPLIES",
+        "funnyKidy": "Funny Kidy",
+        "funnyKidySub": "CREATIVE EDUCATION",
+        "cta": "Discover brand",
+        "communityMetric": "Community +10K",
+        "overlay": "Emotional connection through education & art."
+      },
+      "challenge": {
+        "tag": "THE CHALLENGE",
+        "title": "When creativity meets complex logistics.",
+        "intro": "E-commerce for paints, varnishes, and art supplies requires more than standard logistics: safety, precision, and multi-brand control must work together seamlessly.",
+        "gefahrgut": {
+          "title": "Hazardous Goods Requirements",
+          "description": "Storage and shipping of hazardous materials per ADR. Certified processes for safe transport of paints and varnishes."
+        },
+        "gebinde": {
+          "title": "Sensitive Packaging",
+          "description": "Leak-proof shipping of heavy units. Optimized packaging for sensitive art materials."
+        },
+        "multibrand": {
+          "title": "Multi-Brand Management",
+          "description": "Real-time control of Rich Hobby and Funny Kidy across all channels. Unified data base, central inventory management."
+        },
+        "skalierbarkeit": {
+          "title": "Scalability",
+          "description": "Master sudden demand peaks without fulfillment bottlenecks. Flexible warehouse and capacity management."
+        }
+      },
+      "infrastruktur": {
+        "tag": "THE HAFENX INFRASTRUCTURE",
+        "title": "Custom ecosystem for Smartfarben.",
+        "intro": "HafenX provides the logistical foundation on which Smartfarben grows: from certified chemical fulfillment to seamless multi-channel integration.",
+        "block1": {
+          "number": "01",
+          "title": "Specialized Chemical Fulfillment",
+          "description": "Certified hazardous goods WMS, ADR-compliant processes, and secure storage. Shipping of paints, varnishes, and chemical products without compromising quality or compliance."
+        },
+        "block2": {
+          "number": "02",
+          "title": "Multi-Channel Sync via PlentyOne",
+          "description": "Centralized control of Amazon, eBay, and online shop. Real-time inventory sync, automated order processing, and unified data base."
+        }
+      },
+      "ergebnisse": {
+        "tag": "THE RESULTS",
+        "title": "Growth with color & system.",
+        "revenue": "SALES INCREASE",
+        "costs": "LOGISTICS COSTS",
+        "reliability": "DELIVERY RELIABILITY",
+        "cycle": "FULFILLMENT CYCLE",
+        "richHobbyDesc": "Focus on professional quality and passion of dedicated artists.",
+        "funnyKidyDesc": "Pedagogical approaches and playful creativity for children.",
+        "yourBrand": "YOUR BRAND HERE",
+        "communityDesc": "Regular workshops and exchange formats.",
+        "quote": "HafenX didn't just solve our logistics problems, they created a system that can keep up with our growth. The expertise in handling hazardous goods and heavy shipments is invaluable.",
+        "quoteRole": "Multi-Brand E-Commerce Director",
+        "quoteAuthor": "Founder of Smartfarben"
+      },
+      "metrics": {
+        "revenue": "REVENUE GROWTH YOY",
+        "rating": "CUSTOMER RATING",
+        "markets": "MARKETS IN EUROPE",
+        "costs": "LOGISTICS COSTS"
+      },
+      "story": {
+        "title1": "From Challenge to",
+        "title2": "Solution",
+        "paragraph1": "Smartfarben started with the vision of making high-quality art supplies accessible to artists and hobbyists. But the segment brought unique challenges: hazardous goods handling, heavy shipments, complex return processes, and special storage requirements.",
+        "paragraph2": "HafenX developed tailored solutions for every challenge. Through specialized hazardous goods handling, optimized packaging solutions, and intelligent return prevention, we created a scalable system that enables growth without operational complexity.",
+        "quote": "HafenX didn't just solve our logistics problems, they created a system that can keep up with our growth. The expertise in handling hazardous goods and heavy shipments is invaluable."
+      },
+      "implementation": {
+        "title": "Strategic Implementation",
+        "subtitle": "Specialized solutions for complex logistical challenges."
+      },
+      "services": {
+        "hazmat": { "title": "Hazardous Goods Handling", "description": "Professional handling and shipping of hazardous materials according to ADR regulations. Certified processes for safe transport of paints, varnishes, and chemical products." },
+        "fulfillment": { "title": "Specialized Fulfillment", "description": "Optimized packaging solutions for heavy and sensitive art materials. Efficient warehousing with special requirements for temperature and humidity." },
+        "returns": { "title": "Return Prevention", "description": "Intelligent processes to minimize returns for heavy shipments. Preventive measures and optimized packaging reduce returns by over 40%." }
+      },
+      "stores": {
+        "title": "Our Store",
+        "description": "Discover Smartfarben on our official Shopify store",
+        "visit": "Visit Website",
+        "shopify": { "title": "Shopify Store", "description": "Visit our official Shopify store for high-quality art supplies, paints, markers, and accessories for artists and hobbyists." }
+      },
+      "cta": {
+        "title": "Your brand, our expertise.",
+        "description": "Together we master the logistical hurdles of your e-commerce – from hazardous goods to multi-brand. Let's talk.",
+        "button1": "Inquire now →",
+        "button2": "View services"
+      }
+    },
+    "treat": {
+      "tag": "OUR PROMISE",
+      "title": "We treat your brand as our own.",
+      "paragraph1": "In collaboration with HafenX, you benefit from our dual perspective: We are both experienced service providers and passionate brand owners.",
+      "paragraph2": "Every strategic decision we make for your portfolio is based on methods we have perfected at Nordic Schiller or Smartfarben. In-depth analyses and operational excellence are not a promise for us, but lived everyday life.",
+      "benefit1": {
+        "title": "Deep Analyses",
+        "description": "Strategic data usage for maximum ROI."
+      },
+      "benefit2": {
+        "title": "Operational Depth",
+        "description": "Complete control of the supply chain."
+      },
+      "benefit3": {
+        "title": "Same Diligence",
+        "description": "Your success is our personal mission."
+      },
+      "benefit4": {
+        "title": "Scalability",
+        "description": "Growth without operational pain."
+      }
+    },
+    "cta": {
+      "title": "Do you want to be part of the success story?",
+      "description": "Let's discuss how we can scale your brand with the same passion.",
+      "button": "Book Strategy Call"
+    }
+  },
+  "kabilitaeten": {
+    "hero": {
+      "tag": "OUR CAPABILITIES",
+      "title1": "End-to-end operational capability",
+      "title2": "managing European commerce.",
+      "title": "End-to-End Operational Capability Managing European Commerce",
+      "description": "HafenX is not just a guiding consultant; it is a Germany-based trade organization that actually manages sales, operations, and scaling processes in the European market.",
+      "subtitle": "On this page, you will find not what we promise, but what we can actually do."
+    },
+    "marketplace": {
+      "tag": "COMMERCIAL OPERATIONS",
+      "title": "European Marketplace Operations",
+      "description": "We don't just set up sales channels on Europe's leading marketplaces like Amazon, OTTO, Kaufland, eBay, bol.com, eMAG, and METRO.de; we actively operate them.",
+      "subtitle": "Each marketplace has its own unique regulations, content standards, advertising mechanics, and customer expectations. HafenX has the operational discipline and experience to manage these differences one by one.",
+      "areas": {
+        "title": "Operational areas we undertake:",
+        "item1": "Marketplace account opening and channel setup",
+        "item2": "Product data, content, and visual standardization",
+        "item3": "Platform-specific pricing and campaign management",
+        "item4": "Advertising, visibility, and performance optimization",
+        "item5": "Customer communication, returns, and post-sale processes"
+      },
+      "conclusion": "Multi-channel marketplace management in Europe is not an integration, it is a full-time operation. HafenX undertakes this operation.",
+      "card1Title": "Operative Marketplace Leadership",
+      "card2Title": "International Tax and VAT Compliance",
+      "card2Desc": "We manage pan-European VAT compliance and tax optimization processes, ensuring full tax compliance in international trade.",
+      "card3Title": "Algorithmic SEO & Localization",
+      "card3Desc": "Platform-specific algorithm optimization and multilingual content management for maximum visibility in local markets."
+    },
+    "erp": {
+      "tag": "TECHNICAL EDGE",
+      "title": "ERP & Integration Competency",
+      "badge": "(Official PlentyOne Certified Partner)",
+      "description": "ERP is the backbone of European commerce. With years of field experience, HafenX doesn't just set up ERP systems; it transforms them into working structures.",
+      "subtitle": "As an official PlentyOne Certified Partner, we plan and manage marketplace integrations, B2B platforms, and multi-channel sales infrastructures end-to-end.",
+      "scope": {
+        "title": "Our scope:",
+        "item1": "PlentyOne ERP setup and configuration",
+        "item2": "Multi-marketplace integration",
+        "item3": "Inventory, order, price, and data flow management",
+        "item4": "B2C and B2B infrastructure setups",
+        "item5": "Technical support in Turkish, German, and English"
+      },
+      "conclusion": "Structures that don't know ERP cannot scale in Europe. We build this scaling layer.",
+      "card1Title": "Official PlentyOne Certified Partner",
+      "card2Title": "Central Inventory Management",
+      "card2Desc": "Real-time inventory sync and automated order processing across all channels.",
+      "card3Title": "Automatic Data Analysis",
+      "card3Desc": "Data flow management for AI-powered reporting and performance optimization."
+    },
+    "fulfillment": {
+      "tag": "PHYSICAL INFRASTRUCTURE",
+      "title": "Pan-European Fulfillment & Logistics Capability",
+      "description": "E-commerce cannot be sustained without logistics. HafenX is not a structure that manages logistics from outside; it is an operator within logistics.",
+      "subtitle": "With our Germany-based warehouse infrastructure and Pan-European logistics network, we manage storage, packaging, shipping, and return processes end-to-end.",
+      "infrastructure": {
+        "title": "Our fulfillment infrastructure:",
+        "item1": "Integrated warehouse management with MYSYS software",
+        "item2": "Operations in Germany, Romania, and the UK",
+        "item3": "Agreements with DHL for 1 million+ annual shipping capacity",
+        "item4": "Platform-specific packaging and labeling",
+        "item5": "Return and post-sale process management"
+      },
+      "conclusion": "If logistics is not under control, growth is not scalable.",
+      "hub1Tag": "MAIN HUB: GERMANY",
+      "hub1Title": "CENTRAL DISTRIBUTION (DE)",
+      "hub1Desc": "Germany-based main warehouse operation and Pan-European distribution network.",
+      "hub2Tag": "EAST HUB: ROMANIA",
+      "hub2Title": "EASTERN EUROPE OPERATION (RO)",
+      "hub2Desc": "Romania-based Eastern Europe operation and regional distribution.",
+      "hub3Tag": "UK GATEWAY",
+      "hub3Title": "POST-BREXIT UK (LONDON)",
+      "hub3Desc": "Dedicated operation and customs processes for the UK market.",
+      "mysysLink": "MYSYS INTEGRATED SYSTEM"
+    },
+    "multichannel": {
+      "tag": "SALES STRATEGY",
+      "title": "Multi-Channel Sales & Brand Scaling",
+      "description": "We don't leave brands dependent on a single platform. We create a balanced sales architecture between marketplaces, branded websites, and B2B channels.",
+      "channels": {
+        "title": "Sales channels we manage:",
+        "item1": "Amazon EU & UK",
+        "item2": "European marketplaces",
+        "item3": "Shopify-based branded B2C sites",
+        "item4": "B2B sales platforms"
+      },
+      "conclusion": "Channel diversity ensures not only sales volume but also risk management and sustainable growth."
+    },
+    "shopify": {
+      "title": "Shopify-Based E-Commerce Infrastructures",
+      "badge": "(Official Shopify Partner)",
+      "description": "As an official Shopify Partner, we build sales-ready, scalable, and ERP-integrated e-commerce infrastructures.",
+      "subtitle": "The stores we build are configured not only visually but also in terms of logistics, inventory, and operations to suit the European market.",
+      "focus": {
+        "title": "Areas we focus on:",
+        "item1": "Category-based e-commerce setups",
+        "item2": "High-margin focused configurations",
+        "item3": "ERP and logistics integration",
+        "item4": "Multi-language and multi-currency infrastructures"
+      }
+    },
+    "b2b": {
+      "title": "B2B Commerce & Wholesale Sales Infrastructures",
+      "description": "B2B sales in the European market require separate expertise. HafenX builds and manages specialized B2B commerce infrastructures for manufacturers and distributors.",
+      "solutions": {
+        "title": "Our B2B solutions:",
+        "item1": "Category-specific B2B websites",
+        "item2": "Wholesale pricing and customer segmentation",
+        "item3": "Order, storage, and shipping organization",
+        "item4": "ERP and logistics integration"
+      },
+      "conclusion": "On the B2B side, speed, transparency, and operational clarity are essential. We build this structure from start to finish."
+    },
+    "ai": {
+      "title": "AI-Powered Pricing & Optimization",
+      "description": "Manual management of thousands of products across multiple platforms is not possible. HafenX applies AI-powered systems for pricing and profitability optimization.",
+      "advantages": {
+        "title": "Advantages we provide:",
+        "item1": "Automatic pricing based on competitor analysis",
+        "item2": "Platform-based pricing strategies",
+        "item3": "Profit margin and performance optimization"
+      },
+      "conclusion": "Structures that manage pricing manually cannot scale. We build the system."
+    },
+    "dropshipping": {
+      "title": "Dropshipping & Inventory-Free Sales Models",
+      "description": "You can offer products from HafenX inventory on your own platforms and sites without holding stock.",
+      "subtitle": "In this model, which offers zero-capital sales from Germany; product, inventory, and logistics operations are managed by HafenX."
+    },
+    "closing": {
+      "manifestoTag": "OPERATIONAL MANIFESTO",
+      "title": "This Is Not A Service List",
+      "description": "HafenX does not open its capacity to everyone. It allocates its operational capabilities to the right products, the right brands, and long-term business partnerships.",
+      "subtitle": "This structure is designed not for short-term projects, but for sustainable and scalable European commerce.",
+      "cta": "To see how we work together: → Our Collaboration Model"
+    },
+    "ctaBanner": {
+      "title": "Would you like to see how we work together?",
+      "description": "Explore our commercial organization and cooperation model.",
+      "button": "Our Cooperation Model"
+    }
+  },
+  "werWirSind": {
+    "hero": {
+      "tag": "PHILOSOPHY & STRUCTURE",
+      "title": "Who We Are–",
+      "titleHighlight": "Where We Stand in European Trade",
+      "paragraph1": "European trade is undergoing profound transformation. Digital transformation, global networking, regulatory frameworks, technological leaps, and the expectation for speed and transparency shape the landscape.",
+      "paragraph2": "HafenX emerged as an orchestration of trust, technology, and physical excellence. We understand trade not just as a transaction, but as a complex system of processes, responsibilities, and opportunities."
+    },
+    "organization": {
+      "tag": "THE ORGANIZATION",
+      "title": "What Kind of Organization is HafenX?",
+      "description1": "HafenX is a Germany-based trade and operations organization that connects traditional mercantile competence with modern digital infrastructure. We are not a pure service agency, but creators of trade structures.",
+      "description2": "Our understanding of 'trade' encompasses two dimensions:",
+      "tradeInfrastructure": {
+        "title": "Trade as Infrastructure",
+        "description": "We see goods traffic as a complex network of precise digital and physical processes. Every transaction, every transport, every warehouse movement is part of a larger system that we optimize and scale."
+      },
+      "tradeResponsibility": {
+        "title": "Trade as Responsibility",
+        "description": "We take operational responsibility for our partners' goods in volatile markets. Compliance, quality assurance, and regulatory excellence are not side issues, but core to our identity."
+      },
+      "keyTakeaway": "As an active partner, we engage on equal footing. We are not passive observers, but contribute our own capital, deep industry expertise, and tireless hands-on mentality to every business relationship."
+    },
+    "rationale": {
+      "tag": "OUR RATIONALE",
+      "title": "Why Does HafenX Exist?",
+      "description1": "HafenX was founded as a response to a market gap: the connection between strategic consulting and operational implementation in cross-border trade.",
+      "quote": "International trade sometimes resembles a calm sea, but beneath the surface, complex currents can quickly steer a ship off course.",
+      "description2": "Our mission is to navigate these currents and help companies see the European market as home – not as foreign territory. We focus on entrepreneurial potential, not geographical borders."
+    },
+    "brandIdentity": {
+      "tag": "BRAND IDENTITY",
+      "title": "The Meaning of the Name HafenX",
+      "hafen": {
+        "number": "01.",
+        "title": "The Port",
+        "description": "A port is stability, security, and a safe place for trade. It connects continents, enables exchange, and offers protection from the uncertainties of the open sea. In our name, 'Hafen' stands for the reliability and foundation we provide to our partners."
+      },
+      "x": {
+        "number": "02.",
+        "title": "The X",
+        "description": "The 'X' stands for the variable, the unknown, the potential. It is the multiplier that symbolizes technology, innovation, and scaling. The X transforms linear growth into exponential growth."
+      },
+      "summary": "Together they form our philosophy: We give you the security of a steady port, while together with you we unlock the X – your full potential – in the European market. Like a lighthouse in the fog, we show the direction and ensure a safe passage."
+    },
+    "sustainability": {
+      "tag": "HOW WE CREATE",
+      "title": "Sustainability Over Speed",
+      "description": "We optimize for decades, not quarters. Our focus is on long-term sustainability, not quick wins. Ecological and economic responsibility go hand in hand. We believe in partnerships that last."
+    },
+    "rightPartner": {
+      "tag": "THE RIGHT PARTNER",
+      "title": "For Whom We Are the Right Partner",
+      "description": "HafenX is selective in choosing our partners. We seek companies that see excellent trade as a strategic advantage, not just a cost factor. We work with visionaries and brands willing to question existing structures to achieve radical growth."
+    },
+    "cta": {
+      "title": "Join Us on This Journey.",
+      "description": "Let's shape the future of European trade together. We look forward to meeting you.",
+      "primaryButton": "Request a Conversation Now",
+      "secondaryButton": "Discover Services"
+    }
+  }
+}
+
